@@ -12,4 +12,5 @@ In a nutshell, Monitoring is all about:
 
 A sample screenshot is as shown below:
 
-
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image90.png)
+Figure 90: Cluster Monitoring - Generic features
