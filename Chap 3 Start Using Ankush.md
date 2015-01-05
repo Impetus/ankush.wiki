@@ -53,3 +53,4 @@ The representation of tiles on Cluster Overview page follows a certain standard 
 
 https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image1.png
 
+http://upload.wikimedia.org/wikipedia/commons/thumb/5/54/American_Broadcasting_Company_Logo.svg/220px-American_Broadcasting_Company_Logo.svg.png
