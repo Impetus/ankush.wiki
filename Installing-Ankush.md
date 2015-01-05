@@ -1,16 +1,17 @@
 This section enables the user to install Ankush and start the server.
 
 3.1	Supported OS
-•	Ubuntu Server 64 bit (12.04)
-•	CentOS Server 64 bit (6.2, 6.3, 6.4)
+
+* Ubuntu Server 64 bit (12.04)
+* CentOS Server 64 bit (6.2, 6.3, 6.4)
 
 
 3.2	Requirements
 
 The software prerequisites are as follow:
-•	Java >= 1.6
-•	nmap
-•	SSh client (ssh)
+* Java >= 1.6
+* nmap
+* SSh client (ssh)
 
 
 3.3	Installing
