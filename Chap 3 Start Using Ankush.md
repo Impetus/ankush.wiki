@@ -131,7 +131,7 @@ The hierarchical view based interface is represented using vertical stacking bar
 
 The most recent view can be closed by clicking on rightmost bar while clicking on leftmost bar closes the entire view hierarchy. Clicking anywhere in between on middle bars closes all inner level views above it. Refer to the below screenshot that provides a hierarchical view:
 
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image10.png)
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image11.png)
 Figure 11: Hierarchical view
 
 
