@@ -142,6 +142,7 @@ Ankush UI uses “+” icon to collapse a block.
 Ankush UI uses “-” icon to expand a block.
 
 
+
 4.4.6	Managing Arguments
 
 Ankush UI uses “+” icon to add a new argument. Click “+” icon multiple times to add multiple arguments.
@@ -149,9 +150,11 @@ Ankush UI uses “+” icon to add a new argument. Click “+” icon multiple t
 Ankush UI uses “-” icon to delete an argument.
 
 
+
 4.4.7	Working with Parameters
 
 Parameters can be at cluster and node level. Parameters management user interface remains same regardless of cluster or node level. Managing parameters includes viewing, adding, updating and deleting parameters as required. Refer Parameters section for more information. It should be noted that Node level parameters management functionality are available in few technologies only.
+
 
 
 4.4.8	Ankush Color Coding Conventions
