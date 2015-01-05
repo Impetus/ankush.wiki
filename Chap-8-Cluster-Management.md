@@ -84,10 +84,95 @@ When the nodes are successfully added, the node addition tile displays Node Addi
 Figure 69: Node Addition Completed
 
 
+And also a node deployment success message is shown on the Add Nodes page with status as Deployment Completed.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image70.png)
+Figure 70: Node Addition Success
 
 
+9.4	Nodes
+
+Clicking this link opens the Node List page as described in the following section.
 
 
+9.5	Node List
+
+This page displays the list of nodes that are part of the cluster regardless of their role. The user can perform node related operations like viewing further details, deleting nodes etc. Refer to the screenshot as shown below.
+
+It should be noted that throughout the documentation set, this page will be referred as Node List page.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image71.png)
+Figure 71: Node List
+
+
+Role corresponding to individual node is represented in Type column where multiple roles on same node are separated by “/”
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image72.png)
+Figure 72: Roles
+
+
+This page also highlights the nodes having issues with services or utilization in a different background color.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image73.png)
+Figure 73: Nodes with Issues
+
+
+To view more details about individual node, click on “>” against a particular node. This opens up a Node Details view.
+
+
+9.6	Node Details
+
+Node Details page shows tile corresponding to role (service) of the node. If multiple services are configured on the node, it shown “/” separated E.g. SNN/DN/NN. It also shows all the services that are running or down on that node. It also shows the utilization graph, by default of CPU usage by hourly basis.
+
+It should be noted that throughout the documentation set, this page will be referred as Node Details page.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image74.png)
+Figure 74: Node Details
+
+
+Note: This screenshot is taken from a Cassandra cluster.
+
+The above Node Details page can be accessed through any of the two ways.
+
+1.	On Cluster Details page, by clicking Heat Map tile corresponding to the node.
+2.	On Cluster Details page, by clicking Nodes link. A Node list page is opened. Now, click “>” link corresponding to the node to open Node Details page.
+
+Note:
+If agent is down on any node then Agent down tile is shown for that node. Also, for that node, the following tiles are not displayed over UI:
+•	Service status tile
+•	Utilization alert/warning tile
+
+
+9.6.1	Node Level Parameters
+
+Node level parameters can be managed through Parameter management link as shown at the bottom of the page. The interface and way of adding, updating or deleting a parameter remains same at cluster and node level. Refer Parameters section for more information.
+
+9.7	Managing & Monitoring Services - Node Level
+
+From Node Details page, user can manage state of all the services deployed on that node.
+
+In order to start or stop a particular service, click “Stop” or “Start” respectively against that service.
+
+Also, all the services for a particular node can be controlled and managed through “Actions” menu at Node Details page. In order to start or stop multiple services in one go or perform a group operation, select the services to start or stop and click Actions. Start the services by clicking “Start” or stop by services by clicking “Stop”.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image75.png)
+Figure 75: Managing & Monitoring Services
+
+
+Note: Essentially minimum two services are deployed on each node: “Agent” and “gmond”. Other than these two, more technology specific services can be present on a node.
+
+When a request is placed successfully, a message is displayed to the user as shown below.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image76.png)
+Figure 76: Service Request Dialog
+
+
+9.8	Deleting Nodes
+
+Using “Delete Nodes” functionality user can delete nodes from a cluster by selecting nodes that needs to be eliminated.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image77.png)
+Figure 77: Deleting Nodes
 
 
 
