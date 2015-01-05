@@ -52,3 +52,23 @@ Ankush product is compatible with Mozilla Firefox browser (Version: 20.x – 28.
 The representation of tiles on Cluster Overview page follows a certain standard nomenclature as elicited below:
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image1.png)
+Figure 1: Tile Nomenclature
+
+4.4.2	Page Level Actions
+
+In Ankush UI, there is a page level action link on topmost right corner of the screen which needs to be clicked once user is done with all the data entry on page. This Action dropdown enables the user to view various technology-specific operations that can be performed within a cluster. To give an example: Add Nodes, Delete Cluster etc.
+
+Furthermore, “Apply” and “Revert” buttons refer to saving or reverting the information entered in the form respectively. The entries are not processed and saved in the database if they are not applied.
+
+
+4.4.3	Working with Grids/Tables
+
+At places where information is represented in a certain tabular or matrix format, capabilities like searching, sorting & filtering is provided as applicable.
+
+4.4.3.1	Search
+
+Searching refers to finding any record(s) from the given list. Ankush intelligent searching displays the search results simultaneously as you type your alphabets.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image2.png)
+Figure 2: Intelligent searching – Get as you enter
+
