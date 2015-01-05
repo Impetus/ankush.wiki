@@ -26,7 +26,6 @@ Follow the below given steps:
 
 Access the application at http://<your IP>:8080/ankush
 
-Default credentials
-
+Default credentials:
 Username: admin
 Password: admin
