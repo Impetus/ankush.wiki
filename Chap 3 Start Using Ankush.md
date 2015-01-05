@@ -51,3 +51,5 @@ Ankush product is compatible with Mozilla Firefox browser (Version: 20.x – 28.
 
 The representation of tiles on Cluster Overview page follows a certain standard nomenclature as elicited below:
 
+https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image1.png
+
