@@ -1,5 +1,4 @@
 
-
 Ankush Cluster Manager or Ankush is a Big Data Cluster Management and Auto-provisioning web application that creates and manages clusters of different technologies. Ankush provides visual, graphical, and email notifications regarding the health of a Cluster that allow Cluster Administrators to take informed actions.
 
 Ankush enables you to create and operate these Technology specific Clusters in an easy, streamlined, consistent way with just few clicks. It provides single point interface to manage configurations, manage services, view audit trails, create and view events.
