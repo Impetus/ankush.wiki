@@ -1,11 +1,11 @@
 
 The side bar on left menu has four links in the form of icons. The purpose & description about them is as follows:
 
-Sl. No.   Meaning
-1         System Overview
-2         Cluster Overview with no errors or with with errors / warnings / alerts
-3         Configuration
-4         User
+
+1. System Overview
+2. Cluster Overview with no errors or with with errors / warnings / alerts
+3. Configuration
+4. User
 
 
 7.1	System Overview
