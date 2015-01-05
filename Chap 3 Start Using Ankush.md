@@ -25,3 +25,29 @@ Generally in case of any trouble first point of contacts are log files. There ar
 4.1.3	DB
 
 The database connection information is stored in a file named jdbc.properties at location ~/.ankush/server/db/
+
+
+4.2	Server Hosting
+
+This section capture information related to Ankush server hosting using following two inputs:
+
+1.	Public IP Server : Public IP or a FQDN using which the Ankush server is uniquely identifiable from external network/world
+2.	Public IP Server Port: Port using which the application is reachable from external world. This is normally managed & handled by your network administrator using port forwarding at networking level.
+
+Points to remember
+
+* Note that regardless of location (whether in premise or external world) application must be accessible using the URL constructed from the values mentioned in Public IP Server & Public IP Server Port.
+
+* If server hosting information changed later after already deploying clusters then status of services for clusters that are deployed before changing server hosting information is shown as down.
+
+4.3	Browser Requirements
+
+Ankush product is compatible with Mozilla Firefox browser (Version: 20.x – 28.x) only. Hence, this also is a pre-requisite to efficaciously use Ankush Cluster Manager.
+
+
+4.4	Understanding User Interface Elements
+
+4.4.1	Tile Level Nomenclature
+
+The representation of tiles on Cluster Overview page follows a certain standard nomenclature as elicited below:
+
