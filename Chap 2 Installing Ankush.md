@@ -1,4 +1,4 @@
-This section help the user know the steps to install Ankush and start the server.
+This section help the user know the steps to install Ankush and start the server. 
 
 3.1	Supported OS
 
