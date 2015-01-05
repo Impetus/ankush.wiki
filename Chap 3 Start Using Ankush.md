@@ -54,6 +54,7 @@ The representation of tiles on Cluster Overview page follows a certain standard 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image1.png)
 Figure 1: Tile Nomenclature
 
+
 4.4.2	Page Level Actions
 
 In Ankush UI, there is a page level action link on topmost right corner of the screen which needs to be clicked once user is done with all the data entry on page. This Action dropdown enables the user to view various technology-specific operations that can be performed within a cluster. To give an example: Add Nodes, Delete Cluster etc.
@@ -71,4 +72,15 @@ Searching refers to finding any record(s) from the given list. Ankush intelligen
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image2.png)
 Figure 2: Intelligent searching – Get as you enter
+
+
+In case the search criteria does match with any value as in the available records, the search engine displays a message as “No matching records found”
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image3.png)
+Figure 3: Search criteria
+
+
+4.4.3.2	Sort
+
+The availability of sorting capability on a column is showed by   symbol. Sorting refers to sort 
 
