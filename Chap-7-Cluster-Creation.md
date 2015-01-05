@@ -403,3 +403,51 @@ The opened up page shows three items. By default Deployment progress is visible 
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image54.png)
 Figure 54: Setup details
+
+
+•	Node Status: This allows user to have a look at setup progress on all the nodes at the same time.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image55.png)
+Figure 55: Node status
+
+
+On further drilling down by clicking on the “>” icon as shown on the rightmost column of Node List, user can view node-wise detailed progress chart that covers current ongo-ing activities as well as actions already performed on that node.
+
+•	Deployment Progress: This section shows high-level overall progress of cluster creation
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image56.png)
+Figure 56: Deployment in Progress
+
+
+The progress layout (“Deployment Progress”) remains same across multiple cluster technologies. However, the exact detailed contents of this page or its sub-section/sub-pages may vary depending on the cluster technology.
+
+8.8	Redeploying Cluster with Deployment Error
+
+This feature enables user to redeploy a cluster by making necessary changes or applying fixes. This feature ensures that the failed cluster deployment settings and entries can be reused by making the necessary changes only. Click on a cluster which is in Deployment Error state and needs to be redeployed.
+
+As soon as the user clicks on Deploy button, the deployment process is initiated provided all the fields pass the validations and no errors are occurred. The user is automatically directed to Cluster Overview page where a new cluster tile is shown with state as “Deploying”. Suppose, an error is occurred while deploying a cluster. Then, the cluster tile turns Red with state as “Deployment Error”.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image57.png)
+Figure 57: Cluster with Deployment Error State
+
+
+Click on the tile with state as “Deployment Error”, the deployment progress report is shown along with error highlighted in Red.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image58.png)
+Figure 58: Cluster Deployment Error Details
+
+
+As already explained, Ankush strives to make your user experience better. Ankush provides a functionality of redeploying the cluster by resolving only the errors simultaneously reusing the data already entered throughout the cluster creation process. Hence, just navigate in to the Setup Details page through Setup Details link. The errors are highlighted in Red. All the required fields are editable on this page with a redeploy option at your disposal.
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image59.png)
+Figure 59: Editing Fields of a Failed Cluster
+
+
+Also, check out the Node Details page through Node Details link. This displays a list of all nodes along with their status.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image60.png)
+Figure 60: List of Nodes with Status
+
+
+Note: Redeployment of a Hadoop cluster is not supported currently.
