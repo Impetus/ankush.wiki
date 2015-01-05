@@ -52,3 +52,75 @@ Removing Nodes - When a node is being removed from the cluster
 Removing - When the cluster is getting removed
 
 
+Number of alerts or warnings are shown in the succeeding block.
+
+Next, CPU and memory utilization is shown pictorially.
+
+The last block displays cluster category and the type of environment it was created in.
+
+The next row displays any alerts or warning on the cluster with its count. Below it, average CPU & Memory utilization (for Running clusters only) is shown. The last row on any cluster tile shows the name of cluster technology like Storm, Kafka etc. followed by its environment which could be “In Premise”.
+
+The color of border for the tile also changes along with its state & border follows the same color as used in band for showing state of cluster.
+
+
+7.4	Cluster Tile Click Actions
+
+On Cluster Overview page, clicking the cluster tile, opens up different views based on state of a cluster.
+
+7.4.1	Cluster with Running/Critical/Warning State
+
+Clicking on cluster tile with status as “Running” opens up a cluster details view which provides information about that cluster. This view is technology specific. In order to manage a cluster, refer to Cluster Management section. For more details on monitoring a cluster refer Cluster Monitoring section.
+
+7.4.2	Cluster with Deploying State
+
+This opens up a view showing deployment progress. Refer to section Tracking Cluster Deployment Progress for more details.
+
+
+7.4.3	Cluster with Deployment Error State
+
+Clicking on cluster tile with status as “Deployment Error” opens up a view that provides information about cluster configuration with which cluster was launched & the error that occurred in it during deployment. View of page may change based on the technology of the cluster.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image29.png)
+Figure 29: Error in Cluster Deployment
+
+
+For redeploying a cluster which is in Deployment Error state, refer section Redeploying Cluster with Deployment Error.
+
+
+7.4.4	Cluster with Add Node State
+
+This opens up the same Cluster Details page as in case of Running Cluster. In order to manage a cluster, refer to Cluster Management section. For more details on monitoring a cluster refer Cluster Monitoring section.
+
+
+7.4.5	Cluster with Removing State
+
+Note that when any cluster tile is in "Removing" state, the cluster tile is not clickable.
+
+
+7.5	Creating New Cluster
+
+In order to create a new cluster, the user needs to click on a tile with “+”. On clicking it, a dialog is displayed as shown below. This dialog shown a list of technologies as supported by Ankush. To create a new cluster user need to select the cluster technology through this dialog. The steps specific to the individual cluster technology is covered in detail in Cluster Creation section.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image30.png)
+Figure 30: Select Technology
+
+
+7.6	Configuration
+
+Clicking on configuration link, opens up the same page with which user has already interacted during the application setup.
+
+
+7.7	User
+
+Click User icon to open a user panel. In the opened panel, user can view the name of the logged in user followed by two links as change password and sign out. This feature is accessible anytime regardless of the level of nesting in hierarchy in main view.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image31.png)
+Figure 31: User panel
+
+
+7.7.1	Changing Password
+
+Enter required details. Enter new password. Next, click the “Apply” button.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image32.png)
+Figure 32: Change Password
