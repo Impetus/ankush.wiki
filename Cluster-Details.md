@@ -1,4 +1,3 @@
-## **Cluster Details**
 
 This section covers management of running (Running/Critical/Warning) clusters. Click a Cluster Tile from Cluster Overview page to view Cluster Details page as shown below.
 
