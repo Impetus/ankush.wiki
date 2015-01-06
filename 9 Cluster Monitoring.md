@@ -77,5 +77,166 @@ This section provides details about technology specific items. In case of multip
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image95.png)
 Figure 95: Technology Specific Details
 
+Note: Each technology contains Cluster details page which displays Node list section through the user can further navigate to Node details page. Refer to individual sections for more details.
 
 
+10.5	Events
+
+This summarizes various events occurred on the cluster. 
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image96.png)
+Figure 96: Events Configuration
+
+
+This table lists the events occurred on the cluster. These events includes incidents like Service Up, Service Down, Utilization changes from one range to other range etc. along with their timestamp.
+
+10.6	Log
+
+This functionality allows user to view or download logs of a cluster.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image97.png)
+Figure 97: Logs Configuration
+
+
+User needs to provide inputs like log type, IP. Select the name of file to be viewed.
+
+Type dropdown is populated with unique names of all the services / roles running over a cluster. User needs to select the service name / role which populates IP dropdown with nodes running the selected service. Next, select the node IP from IP dropdown which loads file name dropdown with all the applicable log file names available on the node. Select the log file. User can either view or download the selected log file.
+
+Click on the “View” button to view the log which appears in the Logs section as shown below. The complete log text is not pre-fetched in one go for display. In order to enhance the performance of the application and to utilize the resources like bandwidth smartly, the logs are loaded on demand as user scrolls down.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image98.png)
+Figure 98: View Logs on same page
+
+
+Else, download the log file of the cluster by clicking “Download” which downloads the compressed log file in .zip format.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image99.png)
+Figure 99: Download Logs
+
+Hint: This screenshot is taken from Windows 7 machine.
+
+
+10.7	Audit Trail
+
+This functionality helps to track changes in the configuration parameters of a cluster. It also helps to know the changes that are applied along with the timestamp and the user modifying it. It should be noted that the configuration changes applied on various nodes are tracked and shown separately.
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image100.png)
+Figure 100: Audit Trail Configuration
+
+
+The details of changes in each configuration entry can be found by further opening details.
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image101.png)
+Figure 101: Audit Details
+
+
+10.8	Node Utilization
+
+The primary level node monitoring graph includes CPU and Memory utilization graphs superimposed in the same chart which can be seen on Node Details page as shown below.
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image102.png)
+Figure 102: Utilization Graph of CPU/Memory
+
+
+Detailed node level monitoring graphs are accessible by clicking “>” in Utilization Graph section which opens up node level performance graphs.
+
+10.8.1	Monitoring Performance Graph – Node Level
+
+This includes various System Metrics graphs (i.e. CPU, Memory, Load, Network, and Packet) and other technology specific graphs organized across various relevant categories. 
+
+Note:
+1.	The technology specific graphs are covered in Node Utilization section of individual Technology specific guide.
+2.	System Metrics graphs are independent of technology.
+
+The graphs are displayed in a user-friendly tree view based categorization structure as shown below:
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image103.png)
+Figure 103: Tree level graphs - Node level
+
+
+The graphs are viewport context based enabled. This ensures that even the selected graphs load only when the user scrolls through it. This sets the context and enhances the performance of the application. Once the user scrolls through the graphs, each graph swiftly appears on to the screen for reference monitoring.
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image104.png)
+Figure 104: Utilization Metrics
+
+
+All the graphs are not pre-fetched in one go for display. In order to enhance the performance of the application and to utilize the resources like bandwidth smartly, the graphs are loaded on demand as user scrolls down.
+
+Note: How to differentiate between performance graphs at cluster and node level?
+
+The heading of graphs at cluster level displays the cluster name while the heading of graphs or page at node level displays the IP of the node.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image105.png)
+Figure 105: Performance graphs cluster / node level
+
+
+System Metrics Utilization Graph
+
+A sample of utilization graph for System metrics is as shown below:
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image106.png)
+Figure 106: Utilization graph – System Metrics
+
+
+Process Utilization Graph 
+
+A sample of utilization graph for Process is as shown below:
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image107.png)
+Figure 107: Utilization graph – Process
+
+
+Disk Utilization Graph 
+
+A sample of utilization graph for Disk is as shown below:
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image108.png)
+Figure 108: Utilization graph – Disk
+
+
+CPU Utilization Graph 
+
+A sample of utilization graph for CPU is as shown below:
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image109.png)
+Figure 109: Utilization graph – CPU
+
+
+Load Utilization Graph 
+
+A sample of utilization graph for Load is as shown below:
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image110.png)
+Figure 110: Utilization graph – Load
+
+
+Swap Utilization Graph 
+
+A sample of utilization graph for Swap is as shown below:
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image111.png)
+Figure 111: Utilization graph – Swap
+
+
+Memory Utilization Graph 
+
+A sample of utilization graph for Memory is as shown below:
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image112.png)
+Figure 112: Utilization graph – Memory
+
+
+Network Utilization Graph 
+
+A sample of utilization graph for Network is as shown below:
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image113.png)
+Figure 113: Utilization graph – Network
