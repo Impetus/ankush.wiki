@@ -1,4 +1,3 @@
-## **Deploying Cluster**
 
 •	In the retrieved nodes, allocate the Roles/Services across the nodes. The names of Roles and services displayed against nodes will change according to technology. The user needs to select roles applicable for the technology for which a cluster is deployed.
 •	Ensure that inputs specific to the cluster technology are entered completely as per your configuration requirements.
