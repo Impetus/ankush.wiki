@@ -1,4 +1,3 @@
-## **Configuring Vendor & Version**
 
 The common fields in configuration across all components are as follows:
 
