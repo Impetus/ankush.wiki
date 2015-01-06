@@ -1,6 +1,6 @@
 **[[Home]]**
 * [[Ankush at a Glance]]<br/>
-* [[Installing Ankush]]
+* [[Installing Ankush]]<br/>
 * [[Start Using Ankush]]
      * [[Ankush Metadata Location]]
      * [[Server Hosting]]
@@ -49,6 +49,5 @@
      * [[Log]]
      * [[Audit Trail]]
      * [[Node Utilization]]<br/>
-* [[Tile Summary and Glossary]]
-     * [[Tile Summary]]
-     * [[Glossary]]<br/>
+* [[Tile Summary]]<br/>
+* [[Glossary]]<br/>
