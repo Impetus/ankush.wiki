@@ -61,9 +61,9 @@
           * [[Management Actions]]
           * [[Submitting Application]]
           * [[Application Monitoring]]
-          * [[Configuration]]
+          * [[Hadoop 2 Configuration]]
      * [[Monitoring Hadoop 2 Cluster]]
-          * [[Technology Specific Details]]
+          * [[Hadoop 2 Technology Specific Details]]
           * [[Node Utilization Graph]]
      * [[Tiles Summary]]
 * [[Glossary]]<br/>
