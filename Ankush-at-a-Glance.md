@@ -1,5 +1,3 @@
-# Ankush at a Glance
-
 Ankush brings forth wide-ranging set of features as follows: 
 
 * Big Data Technology Support: Cassandra (Apache, DataStax), Hadoop (Apache), Oracle, Storm, Kafka, Elastic Search and Oracle NoSQL Database.
