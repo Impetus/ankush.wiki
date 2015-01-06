@@ -1,4 +1,3 @@
-## **Ankush Metadata Location**
 
 Ankush creates a folder on file system to store its metadata at a location ~/.ankush (i.e. a folder with name .ankush within the home folder in which tomcat server started). Within this folder there is a folder server inside which there are multiple folders (log, repo)
 
