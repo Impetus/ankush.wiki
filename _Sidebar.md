@@ -50,7 +50,7 @@
      * [[Node Utilization]]<br/>
 * [[Tile Summary]]<br/>
 * [[Ankush for Hadoop 2 Technology]]<br/>
-     * [[Capabilities & Ecosystem Support]]
+     * [[Capabilities & Ecosystem Components Support]]
      * [[Creating Hadoop 2 Cluster]]
           * [[Common Inputs & Actions]]
           * [[Hadoop 2 Specific Inputs & Actions]]
