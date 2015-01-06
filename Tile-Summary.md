@@ -1,5 +1,3 @@
-## **Tiles Summary**
-
 
 The following table summarizes different tiles shown by Ankush on various pages:
 
