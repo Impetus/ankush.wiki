@@ -1,6 +1,4 @@
 
-## **Events**
-
 This summarizes various events occurred on the cluster. 
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image96.png)
