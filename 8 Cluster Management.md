@@ -1,6 +1,6 @@
 This section includes a few generic management related features using Ankush. The management functionality includes many features like adding nodes to a cluster, deleting cluster, deleting node, configuring cluster etc. This section discusses only the common cluster management options, the technology-specific options are covered in user’s guide of individual technologies.
 
-9.1	Cluster Details
+**Cluster Details**
 
 This section covers management of running (Running/Critical/Warning) clusters. Click a Cluster Tile from Cluster Overview page to view Cluster Details page as shown below.
 
@@ -21,7 +21,7 @@ Management Links are denoted as "Nodes >", "Configuration >" etc.
 Management Actions are denoted as "Add Nodes...", "Delete Cluster..." etc.
 
 
-9.2	Add Nodes
+**Add Nodes**
 
 To add new nodes to a cluster, click the “Add Nodes” link from dropdown “Actions” from the top rightmost corner of the screen.
 
@@ -49,7 +49,7 @@ Please note the following points for adding a node:
 3.	New nodes cannot be added in cluster while node addition is already in progress.
 
 
-9.3	Tracking Node Addition
+**Tracking Node Addition**
 
 Node addition can be tracked along with its status through the node addition progress note that is displayed on top of the page.
 
@@ -90,12 +90,12 @@ And also a node deployment success message is shown on the Add Nodes page with s
 Figure 70: Node Addition Success
 
 
-9.4	Nodes
+**Nodes**
 
 Clicking this link opens the Node List page as described in the following section.
 
 
-9.5	Node List
+**Node List**
 
 This page displays the list of nodes that are part of the cluster regardless of their role. The user can perform node related operations like viewing further details, deleting nodes etc. Refer to the screenshot as shown below.
 
@@ -120,7 +120,7 @@ Figure 73: Nodes with Issues
 To view more details about individual node, click on “>” against a particular node. This opens up a Node Details view.
 
 
-9.6	Node Details
+**Node Details**
 
 Node Details page shows tile corresponding to role (service) of the node. If multiple services are configured on the node, it shown “/” separated E.g. SNN/DN/NN. It also shows all the services that are running or down on that node. It also shows the utilization graph, by default of CPU usage by hourly basis.
 
@@ -143,11 +143,11 @@ If agent is down on any node then Agent down tile is shown for that node. Also, 
 •	Utilization alert/warning tile
 
 
-9.6.1	Node Level Parameters
+**Node Level Parameters**
 
 Node level parameters can be managed through Parameter management link as shown at the bottom of the page. The interface and way of adding, updating or deleting a parameter remains same at cluster and node level. Refer Parameters section for more information.
 
-9.7	Managing & Monitoring Services - Node Level
+**Managing & Monitoring Services - Node Level**
 
 From Node Details page, user can manage state of all the services deployed on that node.
 
@@ -167,7 +167,7 @@ When a request is placed successfully, a message is displayed to the user as sho
 Figure 76: Service Request Dialog
 
 
-9.8	Deleting Nodes
+**Deleting Nodes**
 
 Using “Delete Nodes” functionality user can delete nodes from a cluster by selecting nodes that needs to be eliminated.
 
@@ -186,7 +186,7 @@ Figure 78: Node Removal tile
 
 
 
-9.9	Configuration
+**Configuration**
 
 Click “Configuration >” to view and access various configurations. This opens up a list of nodes that are members of this cluster. The user is presented with options Cluster and Alerts. Refer to the screenshot as shown below.
 
@@ -194,7 +194,7 @@ Click “Configuration >” to view and access various configurations. This open
 Figure 79: Configuration at Cluster level
 
 
-9.9.1	Cluster
+**Cluster**
 
 This provides information about the configuration with which cluster was launched in “preview only” mode. The contents viewed may change depending on configuration values used for cluster deployment & depending on environment of the cluster.
 
@@ -202,7 +202,7 @@ This provides information about the configuration with which cluster was launche
 Figure 80: Cluster Configuration
 
 
-9.9.2	Alerts
+**Alerts**
 
 Alert configuration allows the user to configure alert & warning threshold levels for a cluster utilization in terms of CPU and Memory. This feature enables the user to configure thresholds level of alert & warning for CPU & Memory utilization applicable over all the nodes of the cluster on which it is configured.
 
@@ -230,7 +230,7 @@ Figure 82: Alerts - Editable Fields
 Also, by default mail is sent to all users of the system. If the user wants to include any other recipient who is not registered (part of) with Ankush, then their email id can be specified in “Email” field (multiple recipients separated with comma). If the “Inform All Administrators” checkbox is unchecked, then mail will be sent only to the recipients mentioned through Email input.
 
 
-9.9.3	Parameters
+**Parameters**
 
 This functionality helps the user to modify configuration of components. User can add new parameters or modify values of existing parameters. Parameters from same file are grouped in one section that can be collapsed or expanded.
 
@@ -242,7 +242,7 @@ Figure 83: Parameters
 Note: This screenshot is taken from a Hadoop Technology cluster.
 
 
-Add Parameters
+**Add Parameters**
 
 Click “Add Parameter” button from Parameters page. Select the file in which pa-rameter needs to be added. Enter details of the new parameter as required. Click Add.
 
@@ -251,7 +251,7 @@ Click “Add Parameter” button from Parameters page. Select the file in which 
 Figure 84: Add Parameters
 
 
-Update Parameters
+**Update Parameters**
 
 Note that the parameters are editable fields. The fields can be changed to editable mode by clicking on it. Enter a new required value and click the “Apply” button to apply the modified changes.
 
@@ -266,7 +266,7 @@ Note:
 Figure 85: Update Parameters
 
 
-Delete Parameters
+**Delete Parameters**
 
 Clicking "-" button prompts the user confirming the deletion of the parameter. Click Delete to confirm. 
 
@@ -274,7 +274,7 @@ Clicking "-" button prompts the user confirming the deletion of the parameter. C
 Figure 86: Delete Parameters
 
 
-9.10	Delete Cluster
+**Delete Cluster**
 
 Click “Delete Cluster…” from the Actions menu.
 
