@@ -1,6 +1,4 @@
 
-## **Tracking Cluster Deployment Progress**
-
 After completing necessary information for cluster creation, user can proceed for cluster deployment by clicking the “Deploy” button. If there is any validation error in inputs then error is highlighted & is shown on top of the page. If there is no validation error then the page is closed and the view is automatically switched to “Cluster Overview“.
 
 In cluster overview page, user can now see a new cluster tile with its state as “Deploying”. If some error occurs during cluster deployment then the state-name of that tile changes to “Deployment Error” along with color coding of tile. Details related to deployment error can also be identified by clicking on that tile. Quickly Redeploy your cluster by using Redeploy functionality. Refer to “Redeploying Cluster with Deployment Error” section for more details.
