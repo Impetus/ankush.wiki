@@ -1,6 +1,4 @@
 
-## **Applying Configuration Changes**
-
 It should be noted that it is mandatory to click “Apply” button on right top of this page to save any changes (user, Email & Server hosting) done on this page. Without apply click those changes are not saved.
 
 After successfully applying this configuration information
