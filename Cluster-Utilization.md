@@ -1,4 +1,3 @@
-## **Cluster Utilization**
 
 This section provides current utilization of key system parameters at a cluster level. Cluster Utilization consists of three sections:
 1.	Spark-line graph (Memory, CPU, Load and Network)
