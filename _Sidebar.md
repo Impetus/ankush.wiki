@@ -1,10 +1,6 @@
 **[[Home]]**
 * [[Ankush at a Glance]]<br/>
 * [[Installing Ankush]]
-     * [[Supported OS]]
-     * [[Requirements]]
-     * [[Installing]]
-     * [[Accessing]]<br/>
 * [[Start Using Ankush]]
      * [[Ankush Metadata Location]]
      * [[Server Hosting]]
