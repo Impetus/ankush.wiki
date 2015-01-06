@@ -1,4 +1,3 @@
-## **Configuring Technology Specific Details**
 
 ### **Technology Configuration**
 
