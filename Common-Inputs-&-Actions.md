@@ -10,7 +10,7 @@ There are various common inputs while creating a cluster as the above given gene
 * Deploying Cluster: This includes description of how to deploy a cluster.
 * Tracking Cluster Deployment Progress: This includes description of method to track the progress to deploy a cluster.
 
-Please refer to the general section of cluster creation for more information.
+Please refer to the general section of [Cluster creation](https://github.com/impetus-opensource/ankush/wiki/Cluster-Creation) for more information.
 
 
 A screenshot of default blank Hadoop 2 cluster creation page is as shown below:
