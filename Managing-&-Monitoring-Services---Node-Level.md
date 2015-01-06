@@ -1,4 +1,3 @@
-## **Managing & Monitoring Services - Node Level**
 
 From Node Details page, user can manage state of all the services deployed on that node.
 
