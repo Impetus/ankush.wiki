@@ -1,4 +1,3 @@
-## **Server Hosting**
 
 This section capture information related to Ankush server hosting using the following inputs:
 
