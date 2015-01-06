@@ -1,6 +1,4 @@
 
-## **User Management**
-
 User management module enables the user to add, update credentials / details or delete a user.
 
 ### **Add User**
