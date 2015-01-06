@@ -1,4 +1,3 @@
-## **Redeploying Cluster with Deployment Error**
 
 This feature enables user to redeploy a cluster by making necessary changes or applying fixes. This feature ensures that the failed cluster deployment settings and entries can be reused by making the necessary changes only. Click on a cluster which is in Deployment Error state and needs to be redeployed.
 
