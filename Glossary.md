@@ -1,6 +1,4 @@
 
-## **Glossary**
-
 * Ankush Server: Machine on which Ankush bundle is deployed.
 
 * Client: Machines from which Ankush application is accessed using web browser.
