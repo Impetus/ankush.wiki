@@ -8,4 +8,4 @@ The following table summarizes different tiles shown by Ankush on various pages:
 * "DataNodes" tile shown on "Node List" page - Unconditional, always visible
 * "Secondary NameNode" tile shown on "Node List" page - Unconditional, always visible
 
-Note: Common tiles like Node Role tile are listed in the [Tiles Summary - General Tiles](https://github.com/impetus-opensource/ankush/wiki/Tiles-Summary---General-Tiles)
+Note: Common tiles like Node Role tile are listed in [Tiles Summary - General Tiles](https://github.com/impetus-opensource/ankush/wiki/Tiles-Summary---General-Tiles)
