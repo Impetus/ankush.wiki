@@ -18,7 +18,7 @@ Figure 90: Cluster Monitoring - Generic features
 
 There are numerous generic features that are common across technologies as follows:
 
-**Tiles**
+## **Tiles**
 
 Tiles: The topmost item is a group of various tiles which can be an information, Warning or Alert tile. The tiles that are of Warning and Alert category are clickable while tile of information category are clickable in most of the cases.
 
@@ -36,7 +36,7 @@ Information: Provides information.
 The summary of generic tiles applicable to all technologies are described in Tiles Summary section. For understanding technology specific tiles, refer to “Tiles Summary” section of individual Technology specific guide.
 
 
-**Cluster Utilization**
+## **Cluster Utilization**
 
 This section provides current utilization of key system parameters at a cluster level. Cluster Utilization consists of three sections:
 1.	Spark-line graph (Memory, CPU, Load and Network)
@@ -48,7 +48,7 @@ This section provides current utilization of key system parameters at a cluster 
 Figure 92: Cluster Utilization
 
 
-**Monitoring Performance Graph – Cluster Level**
+### **Monitoring Performance Graph – Cluster Level**
 
 A sample screenshot of all metrics is as shown below. It displays the memory, CPU, load, network and packet utilization of the cluster hour-wise, day-wise, week-wise, month-wise and year-wise.
 
@@ -56,7 +56,7 @@ A sample screenshot of all metrics is as shown below. It displays the memory, CP
 Figure 93: View All Metrics
 
 
-**Heat Map**
+## **Heat Map**
 
 This section provides CPU and Memory utilization Heat Map of cluster nodes. Each block corresponds to a node in the cluster. The color of individual block changes independently as per the value of utilization on the corresponding node. By default CPU utilization is shown. By clicking on required metric “CPU” or “Memory” its utilization heat map can be viewed. The node IP to which that Heat Map block corresponds can be identified by resting mouse pointer on it. A tooltip will appear with IP of the node corresponding to the Heat Map.
 
@@ -70,7 +70,7 @@ Note: Refer to Legends for interpreting color coding used for Heat Map tiles.
 Clicking on Heat Map of a particular node opens up node details page for that node.
 
 
-**Technology Specific Details**
+## **Technology Specific Details**
 
 This section provides details about technology specific items. In case of multiple components, a table describing list of components deployed on cluster are displayed along with their respective version. More details related to the individual components can be viewed by clicking on “>” against each component. However, the reporting system is further enhanced and provide lots of information about other components as well like Job Monitoring for a Hadoop cluster etc.
 
@@ -80,7 +80,7 @@ Figure 95: Technology Specific Details
 Note: Each technology contains Cluster details page which displays Node list section through the user can further navigate to Node details page. Refer to individual sections for more details.
 
 
-**Events**
+## **Events**
 
 This summarizes various events occurred on the cluster. 
 
@@ -90,7 +90,7 @@ Figure 96: Events Configuration
 
 This table lists the events occurred on the cluster. These events includes incidents like Service Up, Service Down, Utilization changes from one range to other range etc. along with their timestamp.
 
-**Log**
+## **Log**
 
 This functionality allows user to view or download logs of a cluster.
 
@@ -116,7 +116,7 @@ Figure 99: Download Logs
 Hint: This screenshot is taken from Windows 7 machine.
 
 
-**Audit Trail**
+## **Audit Trail**
 
 This functionality helps to track changes in the configuration parameters of a cluster. It also helps to know the changes that are applied along with the timestamp and the user modifying it. It should be noted that the configuration changes applied on various nodes are tracked and shown separately.
 
@@ -132,7 +132,7 @@ The details of changes in each configuration entry can be found by further openi
 Figure 101: Audit Details
 
 
-**Node Utilization**
+## **Node Utilization**
 
 The primary level node monitoring graph includes CPU and Memory utilization graphs superimposed in the same chart which can be seen on Node Details page as shown below.
 
@@ -143,7 +143,7 @@ Figure 102: Utilization Graph of CPU/Memory
 
 Detailed node level monitoring graphs are accessible by clicking “>” in Utilization Graph section which opens up node level performance graphs.
 
-**Monitoring Performance Graph – Node Level**
+### **Monitoring Performance Graph – Node Level**
 
 This includes various System Metrics graphs (i.e. CPU, Memory, Load, Network, and Packet) and other technology specific graphs organized across various relevant categories. 
 
