@@ -1,6 +1,4 @@
 
-## **Node Utilization**
-
 The primary level node monitoring graph includes CPU and Memory utilization graphs superimposed in the same chart which can be seen on Node Details page as shown below.
 
 
