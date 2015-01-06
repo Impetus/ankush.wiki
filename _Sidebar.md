@@ -49,7 +49,7 @@
      * [[Audit Trail]]
      * [[Node Utilization]]<br/>
 * [[Tile Summary]]<br/>
-* Ankush for Hadoop 2 Technology
+* [[Ankush for Hadoop 2 Technology]]<br/>
      * [[Capabilities & Ecosystem Support]]
      * [[Creating Hadoop 2 Cluster]]
           * [[Common Inputs & Actions]]
