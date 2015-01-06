@@ -1,6 +1,4 @@
 
-## **Java**
-
 Java section covers Java related preferences.
 
 User is provided with two options:
