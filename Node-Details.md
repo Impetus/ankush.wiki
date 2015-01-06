@@ -1,6 +1,4 @@
 
-## **Node Details**
-
 Node Details page shows tile corresponding to role (service) of the node. If multiple services are configured on the node, it shown “/” separated E.g. SNN/DN/NN. It also shows all the services that are running or down on that node. It also shows the utilization graph, by default of CPU usage by hourly basis.
 
 It should be noted that throughout the documentation set, this page will be referred as Node Details page.
