@@ -1,4 +1,3 @@
-## **Tiles**
 
 Tiles: The topmost item is a group of various tiles which can be an information, Warning or Alert tile. The tiles that are of Warning and Alert category are clickable while tile of information category are clickable in most of the cases.
 
