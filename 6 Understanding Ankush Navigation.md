@@ -8,7 +8,7 @@ The side bar on left menu has four links in the form of icons. The purpose & des
 4. User
 
 
-**System Overview**
+## **System Overview**
 
 Clicking on this opens up a page as shown below which gives overview about entire Ankush system. Each piece of key information is represented as a tile. To name a few: Nodes in use, clusters in use, users in use, cluster count per technology per environment.
 
@@ -18,7 +18,7 @@ It should be noted that throughout the documentation set, this page will be refe
 Figure 26: System Overview
 
 
-**Cluster Overview**
+## **Cluster Overview**
 
 Cluster overview dashboard displays various clusters created & managed by Ankush. Each cluster is shown in the form of a tile. In running clusters, the clusters having alerts or warnings are shown separately at top to easily identify cluster with some issues. If there is error in some cluster then the icon   of cluster overview is displayed in red background  
 
@@ -29,7 +29,7 @@ It should be noted that throughout the documentation set, this page will be refe
 Figure 27: Cluster Overview
 
 
-**Understanding Cluster Tile**
+## **Understanding Cluster Tile**
 
 Let us understand a cluster tile by viewing a sample tile as shown below.
 
@@ -63,20 +63,20 @@ The next row displays any alerts or warning on the cluster with its count. Below
 The color of border for the tile also changes along with its state & border follows the same color as used in band for showing state of cluster.
 
 
-**Cluster Tile Click Actions**
+## **Cluster Tile Click Actions**
 
 On Cluster Overview page, clicking the cluster tile, opens up different views based on state of a cluster.
 
-**Cluster with Running/Critical/Warning State**
+### **Cluster with Running/Critical/Warning State**
 
 Clicking on cluster tile with status as “Running” opens up a cluster details view which provides information about that cluster. This view is technology specific. In order to manage a cluster, refer to Cluster Management section. For more details on monitoring a cluster refer Cluster Monitoring section.
 
-**Cluster with Deploying State**
+### **Cluster with Deploying State**
 
 This opens up a view showing deployment progress. Refer to section Tracking Cluster Deployment Progress for more details.
 
 
-**Cluster with Deployment Error State**
+### **Cluster with Deployment Error State**
 
 Clicking on cluster tile with status as “Deployment Error” opens up a view that provides information about cluster configuration with which cluster was launched & the error that occurred in it during deployment. View of page may change based on the technology of the cluster.
 
@@ -87,17 +87,17 @@ Figure 29: Error in Cluster Deployment
 For redeploying a cluster which is in Deployment Error state, refer section Redeploying Cluster with Deployment Error.
 
 
-**Cluster with Add Node State**
+### **Cluster with Add Node State**
 
 This opens up the same Cluster Details page as in case of Running Cluster. In order to manage a cluster, refer to Cluster Management section. For more details on monitoring a cluster refer Cluster Monitoring section.
 
 
-**Cluster with Removing State**
+### **Cluster with Removing State**
 
 Note that when any cluster tile is in "Removing" state, the cluster tile is not clickable.
 
 
-**Creating New Cluster**
+## **Creating New Cluster**
 
 In order to create a new cluster, the user needs to click on a tile with “+”. On clicking it, a dialog is displayed as shown below. This dialog shown a list of technologies as supported by Ankush. To create a new cluster user need to select the cluster technology through this dialog. The steps specific to the individual cluster technology is covered in detail in Cluster Creation section.
 
@@ -105,12 +105,12 @@ In order to create a new cluster, the user needs to click on a tile with “+”
 Figure 30: Select Technology
 
 
-**Configuration**
+## **Configuration**
 
 Clicking on configuration link, opens up the same page with which user has already interacted during the application setup.
 
 
-**User**
+## **User**
 
 Click User icon to open a user panel. In the opened panel, user can view the name of the logged in user followed by two links as change password and sign out. This feature is accessible anytime regardless of the level of nesting in hierarchy in main view.
 
@@ -118,7 +118,7 @@ Click User icon to open a user panel. In the opened panel, user can view the nam
 Figure 31: User panel
 
 
-**Changing Password**
+### **Changing Password**
 
 Enter required details. Enter new password. Next, click the “Apply” button.
 
