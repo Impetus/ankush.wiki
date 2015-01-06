@@ -14,11 +14,11 @@ It should be noted that throughout the documentation set, this page will be refe
 Figure 12: Configuring Ankush
 
 
-**User Management**
+## **User Management**
 
 User management module enables the user to add, update credentials / details or delete a user.
 
-**Add User**
+### **Add User**
 
 “Admin Account” section allows the user to add users. By default, an admin user already exists. Click the Add button to add details for a new user. Four attributes related to a user namely First Name, Last Name, User ID & Email are captured. Enter the required details. An auto-generated Password is mailed to the user on the given email ID. Click the Add button multiple times for creating more users.
 
@@ -28,7 +28,7 @@ Note: In order to make the aforesaid fields’ editable, click on the currently 
 Figure 13: Add user
 
 
-**Update User Details**
+### **Update User Details**
 
 “Admin Account” section allows the user to update user details like first name, last name and Email id which is used for communication. In order to make the aforesaid fields’ editable, click on the currently set value, it automatically converts into an editable field as shown below.
 
@@ -38,7 +38,7 @@ Note: User id cannot be changed.
 Figure 14: Update User Details
 
 
-**Enable/Disable User**
+### **Enable/Disable User**
 
 Ankush allows the access control to the application by offering support for enabling or disabling user accounts. By default, the newly created account status is “Enabled”. To disable the account anytime, select Account Status as “Disabled” for corresponding user.
 
@@ -52,7 +52,7 @@ A disabled user will view the following message on the login screen after a logi
 Figure 16: Disabled Account
 
 
-**Delete User**
+### **Delete User**
 
 “Admin Account” section allows the user to delete users. Click   to delete the user. A notification mail is sent to the user with the subject “Your Ankush Account has been deleted”
 
@@ -60,7 +60,7 @@ Figure 16: Disabled Account
 Figure 17: Delete user confirmation
 
 
-**Email Account**
+### **Email Account**
 
 The “Email Account” section allows the user to configure email account settings. By default, the Email Server Port and other details are prepopulated in this section, update the details as required.
 
@@ -78,7 +78,7 @@ Figure 18: Configure Email Account
 The mail client is authenticated with server (#1) for sending mail using above mail id (#3) & password (#4). For mail functionality to work properly the mentioned server (#1) must have valid working account present on it for sending mail. Also ensure that mail server & port is properly accessible from the Ankush server.
 
 
-**Server Hosting**
+## **Server Hosting**
 
 This section capture information related to Ankush server hosting using the following inputs:
 
@@ -86,7 +86,7 @@ This section capture information related to Ankush server hosting using the foll
 Figure 19: Server Hosting
 
 
-**Applying Configuration Changes**
+## **Applying Configuration Changes**
 
 It should be noted that it is mandatory to click “Apply” button on right top of this page to save any changes (user, Email & Server hosting) done on this page. Without apply click those changes are not saved.
 
