@@ -1,6 +1,4 @@
 
-## **Deleting Nodes**
-
 Using “Delete Nodes” functionality user can delete nodes from a cluster by selecting nodes that needs to be eliminated.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image77.png)
