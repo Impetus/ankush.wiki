@@ -48,7 +48,7 @@
      * [[Log]]
      * [[Audit Trail]]
      * [[Node Utilization]]<br/>
-* [[Tiles Summary]]<br/>
+* [[Tiles Summary - General Tiles]]<br/>
 * [[Ankush for Hadoop 2 Technology]]<br/>
      * [[Capabilities & Ecosystem Components Support]]<br/>
      * **Creating Hadoop 2 Cluster**
