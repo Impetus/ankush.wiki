@@ -1,4 +1,3 @@
-## **Log**
 
 This functionality allows user to view or download logs of a cluster.
 
