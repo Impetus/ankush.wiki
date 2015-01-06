@@ -1,6 +1,6 @@
 This section covers the scenarios after application configuration is done.
 
-**Login Scenario**
+## **Login Scenario**
 
 Access Ankush through the product URL. The user lands on to the Login page.
 
@@ -40,7 +40,7 @@ Figure 23: Forgot Password
 In order to get the user ID, user needs to provide email address registered with Ankush & then needs to click “Continue” button. If the given Email ID is a valid one as registered with Ankush then it is sent to user on the specified email id through an auto-generated mail.
 
 
-**Post-Login Interaction Scenario**
+## **Post-Login Interaction Scenario**
 
 After logging in successfully, the user lands on Ankush Dashboard as shown below. It may look a bit different (populated with various cluster tiles) if some clusters are already deployed using Ankush.
 
