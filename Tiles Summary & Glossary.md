@@ -1,4 +1,4 @@
-Tiles Summary
+**Tiles Summary**
 
 
 The following table summarizes different tiles shown by Ankush on various pages:
@@ -21,7 +21,7 @@ The following table summarizes different tiles shown by Ankush on various pages:
 
 
 
-Glossary
+**Glossary**
 
 * Ankush Server: Machine on which Ankush bundle is deployed.
 
