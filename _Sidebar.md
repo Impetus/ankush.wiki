@@ -49,4 +49,21 @@
      * [[Audit Trail]]
      * [[Node Utilization]]<br/>
 * [[Tile Summary]]<br/>
+* **Ankush for Hadoop 2 Technology**
+     * [[Capabilities & Ecosystem Support]]
+     * [[Creating Hadoop 2 Cluster]]
+          * [[Common Inputs & Actions]]
+          * [[Hadoop 2 Specific Inputs & Actions]]
+     * [[Managing Hadoop 2 Cluster]]
+          * [[Cluster Details]]
+          * [[Node List]]
+          * [[Node Details]]
+          * [[Management Actions]]
+          * [[Submitting Application]]
+          * [[Application Monitoring]]
+          * [[Configuration]]
+     * [[Monitoring Hadoop 2 Cluster]]
+          * [[Technology Specific Details]]
+          * [[Node Utilization Graph]]
+     * [[Tiles Summary]]
 * [[Glossary]]<br/>
