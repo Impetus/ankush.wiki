@@ -6,7 +6,7 @@ Clicking “+” tile opens a dialog for selecting the required technology. Sele
 Figure 33: Creating Cluster
 
 
-**General Details**
+## **General Details**
 
 General details section covers basic information about a cluster including cluster name and description.
 
@@ -16,7 +16,7 @@ Figure 34: General Details
 Description input is available with few technology clusters only.
 
 
-**Java**
+## **Java**
 
 Java section covers Java related preferences.
 
@@ -32,7 +32,7 @@ Figure 35: Java
 •	If java installation is requested then java must not be installed on any node in the clus-ter.
 •	If Java installation not requested rather JAVA_HOME path is specified then across all the nodes of cluster same vendor + version of java must be installed & the JA-VA_HOME location must also be same across all nodes.
 
-**Working with Nodes**
+## **Working with Nodes**
 
 A cluster is made up of nodes. Hence, node selection for creating a cluster is a common action across all the clusters & is an essential part of any cluster creation. In this section of the Getting Started Guide, a basic part which is common across technologies particularly for node authentication and retrieval is covered. Specific fields related to a particular Technology which are displayed in the node list section post node retrieval are discussed in the individual technology-specific guides.
 
@@ -42,23 +42,23 @@ In order to create a cluster, user needs to provide following information relate
 2.	Retrieve Nodes
 3.	Inspect Nodes: This activity is optional. Refer Nodes Inspection section for more information. This functionality can be used to confirm whether the below mentioned prerequisites like Firewall, Require TTY, Sudo user, Loopback address, Wget existence etc. are fulfilled or not.
 
-**Hardware Recommendations**
+### **Hardware Recommendations**
 
 Processor - Dual Core
 RAM - 2GB (Minimum)
 
 
-**Supported Environments**
+### **Supported Environments**
 
 The list of environments that are supported for nodes of a cluster are as follows:
 
-Supported Versions
+**Supported Versions**
 OS - Ubuntu Server 64 bit  (12.04), CentOS Server 64 bit  (6.2, 6.3, 6.4)
 Java (64 bit) - Java 6 (OpenJava, Oracle Java), Java 7 (OpenJava, Oracle Java)
 
 Note: Although, Ankush supported Java 6 and Java 7 both for the cluster nodes, but the user may need to consider the Java version prerequisites pertaining to individual technology. For e.g. Cassandra 2.x versions necessarily requires Java 7 version on cluster nodes. It does not work with Java 6.
 
-**Software Prerequisites**
+### **Software Prerequisites**
 
 In order to create big data clusters using Ankush, the user must ensure that the following prerequisites are fulfilled on all the nodes.
 
@@ -165,7 +165,7 @@ virtualbox      Oracle Linux / RHEL / CentOS-6 / x86_64 - VirtualBox         19
 repolist: 20,194
 
 
-**Node Authentication**
+### **Node Authentication**
 
 “Node Authentication” section on cluster creation page captures input related to user name & authentication. This is the information related to common user login account that must exist on each node which user wants to apply to the cluster. The three kind of inputs captured are as follows:
 
@@ -188,7 +188,7 @@ o	File Upload: If the authentication type selected above is “Shared Key”, th
 Figure 38: Authentication: Shared Key
 
 
-**Node Retrieval**
+### **Node Retrieval**
 
 There are two main sections of inputs for node selection namely:
 
@@ -292,7 +292,7 @@ Figure 46: Node Availability Details4
 
 
 
-**Node Inspection**
+### **Node Inspection**
 
 This feature enables the user to inspect nodes prior to cluster deployment. This increases the possibility of cluster being deployed in a good health without any error, alert or warning. It checks for a lot parameters and probable places where an error might occur.
 
@@ -318,7 +318,7 @@ The various parameters that it checks for are as follows:
 Figure 48: Node Inspection
 
 
-**Configuring Vendor & Version**
+## **Configuring Vendor & Version**
 
 The common fields in configuration across all components are as follows:
 
@@ -337,17 +337,17 @@ b.	Local:
 •	The component Setup bundle path provided must be absolute path to the bun-dle
 4.	Installation Path: In this input user needs to specify the place on local file system where user wants to install this component. User must have sufficient read/write access to the specified location.
 
-**Configuring Technology Specific Details**
+## **Configuring Technology Specific Details**
 
-**Technology Configuration**
+### **Technology Configuration**
 
 In order to find more details about the technology specific configuration parameters, refer to specific technology guides.
 
-**Default Values for Configuration**
+### **Default Values for Configuration**
 
 The configuration parameter inputs are prepopulated with default values that are recommended as per best practices. The default values also helps to minimize the number of inputs for quickly deploying a cluster.
 
-**Node Specific Configuration**
+### **Node Specific Configuration**
 
 In the retrieved nodes, there could be node’s specific configuration applicable to technology like as shown below for Oracle technology.
 
@@ -357,7 +357,7 @@ Figure 50: Node Specific Configuration
 
 Note: In many of the path related configuration parameters, the default value that appears contains “$user”. It should be noted that, it automatically gets updated to “username” based on the value provided in user name input of node authentication.
 
-**Deploying Cluster**
+## **Deploying Cluster**
 
 •	In the retrieved nodes, allocate the Roles/Services across the nodes. The names of Roles and services displayed against nodes will change according to technology. The user needs to select roles applicable for the technology for which a cluster is deployed.
 •	Ensure that inputs specific to the cluster technology are entered completely as per your configuration requirements.
@@ -384,7 +384,7 @@ Figure 52: Validation - Error messages
 Furthermore, the error links are clickable. On clicking it, it shifts the focus of cursor to the exact error field in which inputs are required in order to successfully complete a transaction. It should be noted that in certain cases where the validation value is not an input field but shown as a table cell then the error description link would not transfer its focus to the erroneous field.
 
 
-**Tracking Cluster Deployment Progress**
+## **Tracking Cluster Deployment Progress**
 
 After completing necessary information for cluster creation, user can proceed for cluster deployment by clicking the “Deploy” button. If there is any validation error in inputs then error is highlighted & is shown on top of the page. If there is no validation error then the page is closed and the view is automatically switched to “Cluster Overview“.
 
@@ -421,7 +421,7 @@ Figure 56: Deployment in Progress
 
 The progress layout (“Deployment Progress”) remains same across multiple cluster technologies. However, the exact detailed contents of this page or its sub-section/sub-pages may vary depending on the cluster technology.
 
-**Redeploying Cluster with Deployment Error**
+## **Redeploying Cluster with Deployment Error**
 
 This feature enables user to redeploy a cluster by making necessary changes or applying fixes. This feature ensures that the failed cluster deployment settings and entries can be reused by making the necessary changes only. Click on a cluster which is in Deployment Error state and needs to be redeployed.
 
