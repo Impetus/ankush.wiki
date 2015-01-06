@@ -1,4 +1,3 @@
-## **Understanding User Interface Elements**
 
 ### **Tile Level Nomenclature**
 
