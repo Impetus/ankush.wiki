@@ -1,6 +1,4 @@
 
-## **Understanding Cluster Tile**
-
 Let us understand a cluster tile by viewing a sample tile as shown below.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image28.png)
