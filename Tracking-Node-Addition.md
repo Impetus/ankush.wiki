@@ -1,4 +1,3 @@
-## **Tracking Node Addition**
 
 Node addition can be tracked along with its status through the node addition progress note that is displayed on top of the page.
 
