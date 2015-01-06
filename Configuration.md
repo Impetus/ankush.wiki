@@ -1,6 +1,4 @@
 
-## **Configuration**
-
 Click “Configuration >” to view and access various configurations. This opens up a list of nodes that are members of this cluster. The user is presented with options Cluster and Alerts. Refer to the screenshot as shown below.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image79.png)
