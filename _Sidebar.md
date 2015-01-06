@@ -11,8 +11,6 @@
      * [[Server Hosting]]
      * [[Applying Configuration Changes]]<br/>
 * [[Regular Interaction]]<br/>
-     * [[Login Scenario]]
-     * [[Post Login Interaction Scenario]]<br/>
 * [[Understanding Ankush Navigation]]
      * [[System Overview]]
      * [[Cluster Overview]]
