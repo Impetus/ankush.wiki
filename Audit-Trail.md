@@ -1,6 +1,4 @@
 
-## **Audit Trail**
-
 This functionality helps to track changes in the configuration parameters of a cluster. It also helps to know the changes that are applied along with the timestamp and the user modifying it. It should be noted that the configuration changes applied on various nodes are tracked and shown separately.
 
 
