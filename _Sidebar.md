@@ -24,6 +24,7 @@
      * [[Java]]
      * [[Working With Nodes]]
      * [[Configuring Vendor & Version]]
+     * [[Configuring Technology Specific Details]]
      * [[Deploying Cluster]]
      * [[Tracking Cluster Deployment Progress]]
      * [[Redeploying Cluster with Deployment Error]]<br/>
