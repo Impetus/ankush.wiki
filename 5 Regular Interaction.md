@@ -1,6 +1,6 @@
 This section covers the scenarios after application configuration is done.
 
-6.1	Login Scenario
+**Login Scenario**
 
 Access Ankush through the product URL. The user lands on to the Login page.
 
@@ -8,11 +8,11 @@ Access Ankush through the product URL. The user lands on to the Login page.
 Figure 20: Login page
 
 
-Terms of Use
+**Terms of Use**
 
 Terms of Use link provides the terms and conditions to be abided while using Ankush product. It clearly states the terms and conditions of the Impetus Software License and Services Agreement between your company and Impetus Technologies, Inc.
 
-Release & Version Info
+**Release & Version Info**
 
 This information is pretty important in knowing which version and release a particular user is using. This is particularly required when the user needs to provide a reference, let’s say, to Ankush support for resolving a ticket. Its clear segregation is as follows:
 Version No. (Build No. : Build creation timestamp)
@@ -27,7 +27,7 @@ Enter valid login credentials. Click Sign In. In case user has forgot user id or
 Figure 22: Forgot ID or Password
 
 
-Forgot Password
+**Forgot Password**
 
 Reset the Ankush login password by selecting “I don’t know my password” option. In order to get the password, user needs to provide Ankush User ID & then needs to click “Continue” button. If the given User ID is a valid one, then a new auto-generated password mail is sent to the user on the email id registered with Ankush.
 
@@ -35,12 +35,12 @@ Reset the Ankush login password by selecting “I don’t know my password” op
 Figure 23: Forgot Password
 
 
-Forgot User ID
+**Forgot User ID**
 
 In order to get the user ID, user needs to provide email address registered with Ankush & then needs to click “Continue” button. If the given Email ID is a valid one as registered with Ankush then it is sent to user on the specified email id through an auto-generated mail.
 
 
-6.2	Post Login Interaction Scenario
+**Post-Login Interaction Scenario**
 
 After logging in successfully, the user lands on Ankush Dashboard as shown below. It may look a bit different (populated with various cluster tiles) if some clusters are already deployed using Ankush.
 
