@@ -1,6 +1,4 @@
 
-## **Cluster Tile Click Actions**
-
 On Cluster Overview page, clicking the cluster tile, opens up different views based on state of a cluster.
 
 ### **Cluster with Running/Critical/Warning State**
