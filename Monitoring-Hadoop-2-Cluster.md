@@ -1,7 +1,7 @@
 
 A very important aspect of cluster management is monitoring its health, progress status etc. Ankush provides an exhaustive graphical representation and reporting system of varied aspects. There are numerous generic features / aspects that are covered across technologies as follows:
 
-* Tiles: At very top various tiles are shown which can be classified into different categories like alerts, warning & information. Some of the tiles are clickable & opens up corresponding page related to it. In order to view Hadoop 2 Technology specific tiles, refer to Tiles Summary section.
+* Tiles: At very top various tiles are shown which can be classified into different categories like alerts, warning & information. Some of the tiles are clickable & opens up corresponding page related to it. In order to view Hadoop 2 Technology specific tiles, refer to [Tiles Summary](https://github.com/impetus-opensource/ankush/wiki/Tiles-Summary) section.
 
 * Trend utilization of CPU, Memory, Network, Load and Packet
 
@@ -21,10 +21,8 @@ A very important aspect of cluster management is monitoring its health, progress
 
 Please refer to [Cluster Monitoring](https://github.com/impetus-opensource/ankush/wiki/Cluster-Monitoring) general sections for more information.
 
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image20.png)
+Figure 20: Cluster Monitoring - Generic features
 
 
-
-
-
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image15.png)
+Note: Each technology contains Cluster details page which displays Node list section through the user can further navigate to Node details page. Refer to individual sections for more details.
