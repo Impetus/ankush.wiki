@@ -27,12 +27,28 @@ A screenshot of Hadoop 2 node list page is as shown below.
 Figure 9: Hadoop 2 Node List
 
 
+## Node Details
+
+A screenshot of Hadoop 2 node details page is as shown below:
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image10.png)
+Figure 10: Hadoop 2 Node Details
+
+Note: For “In Premise” Hadoop cluster deployment, the user can configure the exact nodes where particular components needs to be installed. Furthermore, the user can also assign various roles specific to that technology (Hadoop, Hive, Hbase & Zookeeper)
 
 
+## Management Actions
+
+This opens up actions menu that provides various cluster management options as shown below:
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image11.png)
+Figure 11: Management Actions
 
 
+Management Actions provides certain quick links and action options to various functions like viewing logs, viewing events, viewing audit trails etc. these are same links as appearing in the Management Links section - Getting Started Guide.
 
+Also, Add Nodes and Delete Cluster functionality is explained in Management Actions section - Getting Started Guide.
 
+Coming to Manage Configurations, this action option enables the user to manage configurations, again same as “Configuration” link in the Management Links section.
 
-
-
+Refer to Submitting Application section for more information regarding Submit Jobs option.
