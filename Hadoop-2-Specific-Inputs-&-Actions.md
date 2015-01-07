@@ -4,7 +4,7 @@ Note: In many of the path related configuration parameters, the default value th
 
 Other than this, there are few more Hadoop 2 technology specific inputs as follows.
 
-https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image3.png
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image3.png)
 Figure 3: Configuring Hadoop 2 Cluster
 
 
@@ -51,7 +51,7 @@ Currently during Hadoop 2 cluster setup apart from Hadoop user also has provisio
 8.	Sqoop
 9.	Zookeeper
 
-https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image4.png
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image4.png)
 Figure 4: Hadoop 2 Ecosystem Components
 
 
@@ -59,7 +59,7 @@ Out of all these Hadoop 2 components Hbase, Hive & Zookeeper take considerably m
 
 HBase configuration details are as follows:
 
-https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image5.png
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image5.png)
 Figure 5: HBase Configuration
 
 The various configurable parameters on the Hadoop 2’s “Hbase” page as per the user’s deployment environment configuration are as follows:
@@ -80,7 +80,7 @@ The various configurable parameters on the Hadoop 2’s “Hbase” page as per 
 
 Hive configuration details are as follows:
 
-https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image6.png
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image6.png)
 Figure 6: Hadoop 2: Hive Configuration
 
 
@@ -95,7 +95,7 @@ The various configurable parameters on the Hadoop 2’s “Hive” page as per t
 
 Zookeeper configuration details are as follows:
 
-https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image7.png
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image7.png)
 Figure 7: Hadoop 2: Hive - Configurable Parameters
 
 
