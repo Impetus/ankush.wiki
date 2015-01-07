@@ -7,14 +7,24 @@ This section includes the list of features through which Ankush is managed. The 
 * Deleting nodes: This function enables the user to delete nodes.
 * Deleting cluster: This function enables the user to delete a cluster.
 
-Please refer to Cluster Management section for more information.
+Please refer to [Cluster Management section](https://github.com/impetus-opensource/ankush/wiki/Cluster-Management) for more information.
 
-5.1	Cluster Details
+## Cluster Details
 
 Cluster Details page for Hadoop 2 Cluster covers the Hadoop 2 specific items other than the generic items as covered in “Ankush - Getting Started Guide.”
 
 A screenshot of Hadoop 2 Cluster Details page is as shown below:
 
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image8.png)
+Figure 8: Hadoop 2 Cluster Details
+
+
+## Node List
+
+A screenshot of Hadoop 2 node list page is as shown below.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image9.png)
+Figure 9: Hadoop 2 Node List
 
 
 
@@ -22,4 +32,7 @@ A screenshot of Hadoop 2 Cluster Details page is as shown below:
 
 
 
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image1.png)
+
+
+
+
