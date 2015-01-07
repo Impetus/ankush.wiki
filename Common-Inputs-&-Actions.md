@@ -16,7 +16,10 @@ Please refer to the general section of [Cluster Creation](https://github.com/imp
 A screenshot of default blank Hadoop 2 cluster creation page is as shown below:
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image1.png)
+Figure 1: Blank Hadoop 2 Cluster creation page
+
+A screenshot of a filled Hadoop 2 cluster creation page is as shown below:
 
 
-
-
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image2.png)
+Figure 2: Filled Hadoop 2 cluster creation page
