@@ -32,4 +32,4 @@ This functionality helps the user to modify configuration of components. User ca
 
 Figure 19: Hadoop - Parameters
 
-In order to get more information about Add, Update or Delete Parameters refer to Parameters section in general sections.
+In order to get more information about Add, Update or Delete Parameters refer to [Configuration](https://github.com/impetus-opensource/ankush/wiki/Configuration) section in general sections.
