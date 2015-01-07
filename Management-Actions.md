@@ -11,4 +11,4 @@ Also, Add Nodes and Delete Cluster functionality is explained in Management Acti
 
 Coming to Manage Configurations, this action option enables the user to manage configurations, again same as “Configuration” link in the Management Links section.
 
-Refer to Submitting Application section for more information regarding Submit Jobs option.
+Refer to [Submitting Application](https://github.com/impetus-opensource/ankush/wiki/Submitting-Application) section for more information regarding Submit Jobs option.
