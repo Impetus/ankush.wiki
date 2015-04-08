@@ -1,8 +1,11 @@
 
-This section capture information related to Ankush server hosting using following two inputs:
+This section capture information related to Ankush server hosting using following two inputs as elicited below:
 
 1.	Public IP Server : Public IP or a FQDN using which the Ankush server is uniquely identifiable from external network/world
 2.	Public IP Server Port: Port using which the application is reachable from external world. This is normally managed & handled by your network administrator using port forwarding at networking level.
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image1.png)
+Figure 1: Server Hosting
 
 Points to remember
 
