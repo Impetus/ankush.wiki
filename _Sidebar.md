@@ -3,7 +3,6 @@
 * [[Installing Ankush]]<br/>
 * [[Start Using Ankush]]
      * [[Ankush Metadata Location]]
-     * [[Server Hosting]]
      * [[Browser Requirements]]
      * [[Understanding User Interface Elements]]<br/>
 * [[First Time Interaction]]<br/>
