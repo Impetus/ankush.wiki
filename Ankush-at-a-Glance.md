@@ -11,7 +11,7 @@ Ankush brings forth wide-ranging set of features as follows:
   * Tiles for Alerts, Warning, Services status, Node down and information
 
 * Hadoop-specific features:
-  * Ecosystem components deployment: Flume, Hbase, Hive, Mahout, Oozie, Pig, Solr, Sqoop, Zookeeper
+  * Ecosystem components deployment: Zookeeper
   * Ecosystem certification
   * Configuration Management
   * Job Management (Submission, monitoring, priority change)
