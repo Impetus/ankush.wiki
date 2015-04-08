@@ -11,7 +11,6 @@
      * [[Applying Configuration Changes]]<br/>
 * [[Regular Interaction]]<br/>
 * [[Understanding Ankush Navigation]]
-     * [[System Overview]]
      * [[Cluster Overview]]
      * [[Understanding Cluster Tile]]
      * [[Cluster Tile Click Actions]]
