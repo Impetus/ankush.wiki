@@ -30,9 +30,7 @@ Figure 15: Enable/Disable User
 
 
 A disabled user will view the following message on the login screen after a login attempt.
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image16.png)
-Figure 16: Disabled Account
+Your account is disabled. Contact Ankush administrator.
 
 
 ### **Delete User**
