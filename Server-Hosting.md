@@ -5,7 +5,7 @@ This section capture information related to Ankush server hosting using followin
 2.	Public IP Server Port: Port using which the application is reachable from external world. This is normally managed & handled by your network administrator using port forwarding at networking level.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image200.png)
-Figure 1: Server Hosting
+Figure 19: Server Hosting
 
 Points to remember
 
