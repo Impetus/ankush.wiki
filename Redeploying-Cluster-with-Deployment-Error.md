@@ -20,10 +20,7 @@ As already explained, Ankush strives to make your user experience better. Ankush
 Figure 59: Editing Fields of a Failed Cluster
 
 
-Also, check out the Node Details page through Node Details link. This displays a list of all nodes along with their status.
+Also, check out the Deployment Logs page through Deployment Logs link. This displays all the logs in detail.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image60.png)
 Figure 60: List of Nodes with Status
-
-
-Note: Redeployment of a Hadoop cluster is not supported currently.
