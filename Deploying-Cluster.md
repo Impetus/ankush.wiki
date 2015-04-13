@@ -3,12 +3,6 @@
 •	Ensure that inputs specific to the cluster technology are entered completely as per your configuration requirements.
 •	For increasing the chances of successful deployment of any cluster, Ankush team recommends to use “Inspect Nodes” feature as mentioned in Inspect Nodes section.
 •	Click “Deploy” button located at rightmost top of the main cluster creation screen.
-
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image51.png)
-Figure 51: Click Deploy
-
-
 •	Rectify errors, if any. The description of the errors is shown on top of the page as well as the erroneous fields are highlighted in Red color.
 •	Next, the cluster creation page is automatically closed and user is redirected to main Cluster Overview page wherein user can view the cluster is Deploying state. Tap on to the cluster to view its deployment progress.
 
