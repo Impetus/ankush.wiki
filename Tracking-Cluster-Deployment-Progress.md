@@ -14,10 +14,23 @@ The opened up page shows three items. By default Deployment progress is visible 
 
 •	Setup Details: This link opens up a detailed view that shows the configuration that was provided for cluster creation. It should be noted that the fields are not editable in this case as the cluster is getting deployed as shown below.
 
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image53.png)
+Figure 54: Deployment Progress
+
+
 •	Node Status: This allows user to have a look at setup progress on all the nodes at the same time.
 
 On further drilling down by clicking on the “>” icon as shown on the rightmost column of Node List, user can view node-wise detailed progress chart that covers current ongoing activities as well as actions already performed on that node.
 
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image53.png)
+Figure 55: Deployment Progress
+
 •	Deployment Progress: This section shows high-level overall progress of cluster creation
 
 The progress layout (“Deployment Progress”) remains same across multiple cluster technologies. However, the exact detailed contents of this page or its sub-section/sub-pages may vary depending on the cluster technology.
+
+
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image53.png)
+Figure 56: Deployment Progress
