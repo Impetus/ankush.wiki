@@ -273,11 +273,14 @@ The various parameters that it checks for are as follows:
 4.	Firewall
 5.	Port availability
 6.	Require TTY
-7.	Sudo user
-8.	Loopback address
-9.	Wget existence
-10.	JPS process list
-11.	Overall Status
+7.	AnkushAgent Install Dir Disk Space
+8.	Sudo user
+9.	Loopback address
+10.	Wget existence
+11.	Tar existence
+12.	Jps existence
+13.	JPS process list
+14.	Overall Status
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image48.png)
 Figure 48: Node Inspection
