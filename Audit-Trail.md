@@ -4,10 +4,3 @@ This functionality helps to track changes in the configuration parameters of a c
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image100.png)
 Figure 100: Audit Trail Configuration
-
-
-The details of changes in each configuration entry can be found by further opening details.
-
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image101.png)
-Figure 101: Audit Details
