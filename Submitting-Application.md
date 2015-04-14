@@ -3,5 +3,5 @@ To submit an application on to Hadoop 2 cluster, click on â€œSubmit Applicationâ
 In order to remove an argument, click on "-" against that particular argument.
 
 
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image12.png)
-Figure 12: Submit Application
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image155.png)
+Figure: Submit Application
