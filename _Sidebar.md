@@ -36,6 +36,7 @@
      * [[Managing & Monitoring Services - Node Level]]
      * [[Deleting Nodes]]
      * [[Alerts and High Availability]]
+     * [[Parameters]]
      * [[Deleting Cluster]]<br/>
 * [[Cluster Monitoring]]
      * [[Tiles]]
