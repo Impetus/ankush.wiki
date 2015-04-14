@@ -14,9 +14,4 @@ Figure 88: Delete Cluster Confirmation
 The user can view changes to Cluster Overview with the cluster tile status as “Removing…”
 No operation can be performed over the tile that is being removed. It is not clickable.
 
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image89.png)
-Figure 89: “Removing…” tile
-
-
 Once deleted, the tile disappears.
