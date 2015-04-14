@@ -37,7 +37,6 @@
      * [[Deleting Nodes]]
      * [[Alerts and High Availability]]
      * [[Submitting Application]]
-     * [[Application Monitoring]]
      * [[Parameters]]
      * [[Deleting Cluster]]<br/>
 * [[Cluster Monitoring]]
@@ -48,6 +47,7 @@
      * [[Events]]
      * [[Log]]
      * [[Audit Trail]]
+     * [[Application Monitoring]]
      * [[Node Utilization]]<br/>
 * [[Tiles Summary - General Tiles]]<br/>
      * [[Tiles Summary]]
