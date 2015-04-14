@@ -20,4 +20,4 @@ Else, download the log file of the cluster by clicking “Download” which down
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image99.png)
 Figure 99: Download Logs
 
-Hint: This screenshot is taken from Windows 7 machine.
+Hint: This screenshot is taken from Windows 8 machine.
