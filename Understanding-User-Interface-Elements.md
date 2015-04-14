@@ -3,7 +3,7 @@
 
 The representation of tiles on Cluster Overview page follows a certain standard nomenclature as elicited below:
 
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image1.png)
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image28.png)
 Figure 1: Tile Nomenclature
 
 
@@ -73,18 +73,6 @@ Figure 10: Data Entry and Editing
 
 
 By pressing Enter, user can move out of editing mode.
-
-
-### **Hierarchical Views**
-
-When details related to some item is available, next to the item heading a symbol “>” is present. Clicking on it enables the user to view further details.
-
-The hierarchical view based interface is represented using vertical stacking bars at left hand (with links) besides the side menu bar. The number of vertical bars gives the information about level of nesting in the hierarchical view.
-
-The most recent view can be closed by clicking on rightmost bar while clicking on leftmost bar closes the entire view hierarchy. Clicking anywhere in between on middle bars closes all inner level views above it. Refer to the below screenshot that provides a hierarchical view:
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image11.png)
-Figure 11: Hierarchical view
 
 
 ### **Expand & Collapse Functionality**
