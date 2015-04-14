@@ -57,11 +57,7 @@ Figure 7: Filtering (Criteria - Selected)
 
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image8.png)
-Figure 8: Filtering (Criteria - Available)
-
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image9.png)
-Figure 9: Filtering (Criteria - Error)
+Figure 8: Filtering (Criteria - Error)
 
 
 ### **Data Entry & Editing**
