@@ -5,14 +5,6 @@ Click “Alerts and High Availability” from the left menu bar to view, access 
 Figure 79: Reaching Alerts and High Availability page
 
 
-### **Cluster**
-
-This provides information about the configuration with which cluster was launched in “preview only” mode. The contents viewed may change depending on configuration values used for cluster deployment & depending on environment of the cluster.
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image80.png)
-Figure 80: Cluster Configuration
-
-
 ### **Alerts**
 
 Alert configuration allows the user to configure alert & warning threshold levels for a cluster utilization in terms of CPU and Memory. This feature enables the user to configure thresholds level of alert & warning for CPU & Memory utilization applicable over all the nodes of the cluster on which it is configured.
