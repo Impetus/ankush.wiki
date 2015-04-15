@@ -12,7 +12,7 @@ The configuration parameter inputs are pre-populated with default values that ar
 In the retrieved nodes, the necessary configuration needs to be done which can be done by clicking Configure while deploying or registering a component. When you click on Configure, a form opens with almost all the related fields pre-populated with the default values which can be easily applied to be deployed for the cluster under creation.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image50.png)
-Figure 50: Node Specific Configuration
+Figure 50: Configure Component - Deploy mode
 
 
 Note: In many of the path related configuration parameters, the default value that appears contains “$user”. It should be noted that, it automatically gets updated to “username” based on the value provided in user name input of node authentication.
