@@ -137,9 +137,13 @@ Figure 36: Node Authentication
 
 
 •	Username: Enter the user name that will be used for login (This must be same across all the nodes as per also mentioned in prerequisites.)
+
 •	Authentication Type: A user account can be authenticated either using password or using the second option of shared key. Depending on the type of authentication selected, the next input changes either to “Password” or to “File Upload” to upload the shared key
-•	Password / File Upload: 
+
+•	Password / File Upload:
+
 o	Password: If in above input the selected authentication type is password then the user needs to enter password. (See image given above for password)
+
 •	Node Rights: The rights on a node can be sudo or non-sudo. Sudo rights would mean that you would be able to use Ankush seamlessly without any hassles. Contrastingly, if you are a non-sudo user, you may be restricted of few operations like installation of Ganglia component etc.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image37.png)
@@ -157,6 +161,7 @@ Figure 38: Authentication: Shared Key
 There are two main sections of inputs for node selection namely:
 
 •	Search and Select Nodes: This captures information for node selection criteria
+
 •	Node List: This shows the retrieved / detected nodes. The output may vary as per the technology. However, few items or columns remains same regardless of the technology.
 
 Search and Select Nodes
