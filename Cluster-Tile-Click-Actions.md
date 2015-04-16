@@ -14,7 +14,7 @@ This opens up a view showing deployment progress. Refer to section Tracking Clus
 
 Clicking on cluster tile with status as “Deployment Error” opens up a view that provides information about cluster configuration with which cluster was launched & the error that occurred in it during deployment. View of page may change based on the technology of the cluster.
 
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image29.png)
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image60.png)
 Figure 29: Error in Cluster Deployment
 
 
