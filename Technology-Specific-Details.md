@@ -7,6 +7,7 @@ Figure: Technology Specific Details - Hadoop
 You can also directly access this through the menu as shown below.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image152.png)
+
 Figure: Technology Specific Details - Menu
 
 
