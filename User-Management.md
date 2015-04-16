@@ -43,14 +43,15 @@ Figure 17: Delete user confirmation
 
 ### **Email Account**
 
-The “Email Account” section allows the user to configure email account settings. By default, the Email Server Port and other details are prepopulated in this section, update the details as required.
+The “Email Account” section allows the user to configure email account settings. By default, the Email Server Port and other details are pre-populated in this section, update the details as required.
 
 1.	Email Server: IP or host name of email server
 2.	Email Server Port: Port on which SMTP service is accessible for sending mail
 3.	Email: A valid user account information that is used to send mail (in format like abc@pqr.xyz)
-4.	Account Password: Password for above mentioned Email account
-5.	Confirm the password by retyping the same
-6.	Use SSL: If the mail server expects connection on SSL then user needs to check it.
+4.	Username: The username as in user credentials
+5.	Account Password: Password for above mentioned Email account
+6.	Use SSL: If the mail server expects connection on SSL then user needs to check it
+7.	Email Verification: Verify your email by clicking "Send Test Mail". Enter you email and click Send. A test mail would be sent to you.
 
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image18.png)
