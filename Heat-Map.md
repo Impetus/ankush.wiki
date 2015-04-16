@@ -3,6 +3,7 @@ This section provides CPU and Memory utilization Heat Map of cluster nodes. Each
 
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image94.png)
+
 Figure 94: Heat Map
 
 
