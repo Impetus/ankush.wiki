@@ -65,7 +65,7 @@ Figure 8: Filtering (Criteria - Error)
 Clicking a label converts it into a text input field for data entry/editing. It should be noted that this behavior is specific only to the fields that are editable in the given context.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image10.png)
-Figure 10: Data Entry and Editing
+Figure 9: Data Entry and Editing
 
 
 By pressing Enter, user can move out of editing mode.
