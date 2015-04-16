@@ -23,6 +23,10 @@
      * [[Working With Nodes]]
      * [[Configuring Vendor & Version]]
      * [[Configuring Technology Specific Details]]
+     * [[Deploy Mode - Configuration]]
+     * [[Deploy Mode - Map Nodes]]
+     * [[Register Mode - Configuration]]
+     * [[Register Mode - Map Nodes]]
      * [[Deploying Cluster]]
      * [[Tracking Cluster Deployment Progress]]
      * [[Redeploying Cluster with Deployment Error]]<br/>
