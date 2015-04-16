@@ -5,3 +5,6 @@ Just configure details by filling the fields with the appropriate values and cli
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image161.png)
 Figure: Configure Component - Register mode
+
+
+It should be noted that the above screenshot is of Configuration page of "Hadoop" component in the Register mode. In the similar fashion, you can easily configure Ganglia and Zookeeper as well.
