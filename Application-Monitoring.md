@@ -1,6 +1,6 @@
 This opens up view for application monitoring:
 
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/hadoop/Image156.png)
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image156.png)
 Figure: Application Monitoring
 
 
