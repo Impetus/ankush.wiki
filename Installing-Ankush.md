@@ -10,7 +10,6 @@ This section help the user know the steps to install Ankush and start the server
 
 The software prerequisites are as follow:
 * Java >= 1.6
-* nmap
 * SSh client (ssh)
 
 
