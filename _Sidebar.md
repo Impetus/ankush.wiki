@@ -15,7 +15,6 @@
      * [[Understanding Cluster Tile]]
      * [[Cluster Tile Click Actions]]
      * [[Creating New Cluster]]
-     * [[Understanding Configuration]]
      * [[User]]<br/>
 * [[Cluster Creation]]
      * [[General Details]]
