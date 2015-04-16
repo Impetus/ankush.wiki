@@ -169,10 +169,10 @@ Figure 39: Search & Select Nodes
 
 •	Mode: Captures the method of specifying node information which could be Host names or File Upload
 
-o 	Host Names: Provide comma separated host names as shown below:
+o 	Host Names: Provide comma separated host names in the Host Name List field. For example: m171-74,m171-82,m145-113,m145-115
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image40.png)
-Figure 40: Search Nodes: IP Range
+Figure 40: Search Nodes: Host Names List
 
 
 o	File Upload: In this case the next input changes to File Upload. The user needs to upload a file that contains information related to nodes. Each line of the uploaded file can consist of valid IP address or node detection patterns.
