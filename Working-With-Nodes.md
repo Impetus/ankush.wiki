@@ -61,9 +61,7 @@ Default view:
 127.0.x.x 
 ::1
 
-Commented view:
-#127.0.x.x 
-#::1
+Commented view: #127.0.x.x #::1
 
 2.	Must have proper binding of host with IP
 
