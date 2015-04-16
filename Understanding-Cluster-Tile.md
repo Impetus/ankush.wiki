@@ -26,6 +26,6 @@ Next, CPU and memory utilization is shown pictorially.
 
 The last block displays cluster category and the type of environment it was created in.
 
-The next row displays any alerts or warning on the cluster with its count. Below it, average CPU & Memory utilization (for Running clusters only) is shown. The last row on any cluster tile shows the name of cluster technology like Storm, Kafka etc. followed by its environment which could be “In Premise”.
+The next row displays any alerts or warning on the cluster with its count. Below it, average CPU & Memory utilization (for Running clusters only) is shown. The last row on any cluster tile shows the name of cluster technology like Hadoop.
 
 The color of border for the tile also changes along with its state & border follows the same color as used in band for showing state of cluster.
