@@ -10,6 +10,7 @@ Figure 49: Common Configuration
 3.	Component Setup Bundle source: The possible sources are-
 
 a.	Download:
+
 •	Source URL /Path: If bundle source is Download then download URL is to be provided.
 Note: If download option is selected for downloading component setup bundle then the download URL must be accessible from nodes where it is supposed to be installed. Secondly there should not be any restriction on download limit which might hinder in bundle downloading.
 
