@@ -6,6 +6,7 @@ This section provides current utilization of key system parameters at a cluster 
 
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image92.png)
+
 Figure 92: Cluster Utilization
 
 
