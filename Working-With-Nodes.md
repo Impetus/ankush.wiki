@@ -226,35 +226,6 @@ In this retrieved node list, the nodes which are not available for selection are
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image42.png)
 Figure 42: Node List
 
-On clicking “>” opens up a page that provides more details about the information relate to that node.
-
-
-Possible reason for disabling the checkbox & highlighting the node as unavaila-ble are:
-•	Node unavailable (not online)
-•	Node authentication failure
-•	Node already in use in some of the existing cluster
-The below figure shows a sample screenshot of node details where node is available for use.
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image43.png)
-Figure 43: Node Availability Details1
-
-The below figure shows a sample screenshot of node details where node is available for use but it is not authenticated. Hence, it cannot be used.
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image44.png)
-Figure 44: Node Availability Details2
-
-
-The below figure shows a sample screenshot of node details where node is already in use. Hence, it cannot be used.
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image45.png)
-Figure 45: Node Availability Details3
-
-
-The below figure shows a sample screenshot of node details where node is not reachable. Hence, it cannot be used.
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image46.png)
-Figure 46: Node Availability Details4
-
 
 
 ### **Node Inspection**
