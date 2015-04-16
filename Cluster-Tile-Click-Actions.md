@@ -23,7 +23,7 @@ For redeploying a cluster which is in Deployment Error state, refer section Rede
 
 ### **Cluster with Add Node State**
 
-This opens up the same Cluster Details page as in case of Running Cluster. In order to manage a cluster, refer to Cluster Management section. For more details on monitoring a cluster refer [Cluster Monitoring section](https://github.com/impetus-opensource/ankush/wiki/9-Cluster-Monitoring) section.
+This opens up the same Cluster Details page as in case of Running Cluster. In order to manage a cluster, refer to Cluster Management section. For more details on monitoring a cluster refer [Cluster Monitoring section](https://github.com/impetus-opensource/ankush/wiki/Cluster-Monitoring).
 
 
 ### **Cluster with Removing State**
