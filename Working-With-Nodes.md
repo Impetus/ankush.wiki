@@ -204,7 +204,7 @@ Figure 42: Node List
 This feature enables the user to inspect nodes prior to cluster deployment. This increases the possibility of cluster being deployed in a good health without any error, alert or warning. It checks for a lot parameters and probable places where an error might occur.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image47.png)
-Figure 47: Inspect Nodes
+Figure 43: Inspect Nodes
 
 
 The various parameters that it checks for are as follows:
@@ -225,4 +225,4 @@ The various parameters that it checks for are as follows:
 14.	Overall Status
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image48.png)
-Figure 48: Node Inspection
+Figure 44: Node Inspection
