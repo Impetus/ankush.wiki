@@ -139,9 +139,10 @@ Figure 36: Node Authentication
 
 
 •	Username: Enter the user name that will be used for login (This must be same across all the nodes as per also mentioned in prerequisites.)
-•	Authentication Type: A user account can be authenticated either using password or using the second option of shared key. Depending on the type of authentica-tion selected, the next input changes either to “Password” or to “File Upload” to upload the shared key
+•	Authentication Type: A user account can be authenticated either using password or using the second option of shared key. Depending on the type of authentication selected, the next input changes either to “Password” or to “File Upload” to upload the shared key
 •	Password / File Upload: 
 o	Password: If in above input the selected authentication type is password then the user needs to enter password. (See image given above for password)
+•	Node Rights: The rights on a node can be sudo or non-sudo. Sudo rights would mean that you would be able to use Ankush seamlessly without any hassles. Contrastingly, if you are a non-sudo user, you may be restricted of few operations like installation of Ganglia component etc.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image37.png)
 Figure 37: Authentication: Password
@@ -159,7 +160,6 @@ There are two main sections of inputs for node selection namely:
 
 •	Search and Select Nodes: This captures information for node selection criteria
 •	Node List: This shows the retrieved / detected nodes. The output may vary as per the technology. However, few items or columns remains same regardless of the technology.
-Note: Node retrieval is applicable for in-premise environment clusters only.
 
 Search and Select Nodes
 
@@ -181,39 +181,6 @@ o	File Upload: In this case the next input changes to File Upload. The user need
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image41.png)
 Figure 41: Search Nodes: File Upload
 
-
-**Node Detection Patterns**
-
-User can specify various patterns for node detection. A detailed information about the patterns are as follows:
-
-Range:
-It could be in any octant not necessarily last one only - 192.168.41.90-93
-Open Range upper bound unspecified:
-Default upper bound taken as 255 when not specified - 192.168.41.134-
-Open Range lower bound unspecified:
-Default lower bound taken as 0 when not specified - 192.168.41.-5
-CIDR Notation: /xx - 192.168.41.xyz/28    192.168.41.0/28
-Multiple values per octant:
-Separated by comma(,) - 192.168.41,43.0/28
-Multiple patterns can also be specified which could be any combination from above - 192.168.3-5,7.1/6   192.168.41,43
-
-
-**Points to remember**
-1.	Multiple patterns needs to be separated by space and not by comma as comma is reserved for separating multiple values in an octant.
-2.	Each octant can have values from 0 – 255 (actually 1-254 in relevant octants as IP addresses ending with 0 & 255 are reserved for special purpose like network iden-tification & broadcasting).
-3.	The range should always in format of lowerLimit – upperLimit
-4.	While using file upload for specifying nodes, the individual node IP or pattern should be separated by newline or space
-5.	If no value specified after comma (,) then value 0 is taken by default for next un-specified value.
-
-•	Rack Mapping: This feature helps in classifying nodes rack-wise. This is not a mandatory input.
-
-Note: Rack mapping is supported with few technologies only.
-
-o	Upload File: Upload the rack mapping file. It’s format is to be saved in a text file as:
-IP1:DataCenter1:RackX
-IP2:DataCenter2:RackY
-IP3:DataCenter3:RackA
-IP4:DataCenter4:RackB
 
 After clicking “Retrieve” button, its caption changes to “Retrieving” & then node list is populated with nodes matching the given node selection criteria.
 
