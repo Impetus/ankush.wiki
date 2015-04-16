@@ -54,6 +54,5 @@
      * [[Audit Trail]]
      * [[Application Monitoring]]
      * [[Node Utilization]]<br/>
-* [[Tiles Summary - General Tiles]]<br/>
-* [[Tiles Summary - Specific Tiles]]
+* [[Tiles Summary]]<br/>
 * [[Glossary]]<br/>
