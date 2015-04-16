@@ -14,6 +14,3 @@ A sample screenshot is as shown below:
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image90.png)
 Figure 90: Cluster Monitoring - Generic features
-
-
-There are numerous generic features that are common across technologies as follows:
