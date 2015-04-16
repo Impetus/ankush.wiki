@@ -6,3 +6,6 @@ Just configure the role(s) through simple selection and click Apply. Refer to th
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image160.png)
 Figure: Node Mapping of Component - Deploy mode
+
+
+It should be noted that the above screenshot is of Node Mapping page of "Hadoop" component. In the similar fashion, you can easily configure node roles for Ganglia and Zookeeper as well.
