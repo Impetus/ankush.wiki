@@ -1,4 +1,6 @@
 
+### **General Tiles**
+
 The below list summarizes different tiles shown by Ankush on various pages:
 
 * "Service Down Tile" shown on "Cluster Details" page - Conditional, in case of problem (any technology services or even agent or ganglia services)
@@ -17,6 +19,8 @@ The below list summarizes different tiles shown by Ankush on various pages:
 
 * "Node Role Tile Type" shown on "Node Details" page - Unconditional, always visible (Excluding Oracle Cluster). A list of all the Services/Roles configured on the node are shown in the tile title separated by “/”
 
+
+### **Specific Tiles**
 
 The below list summarizes specific tiles shown by Ankush on various pages:
 
