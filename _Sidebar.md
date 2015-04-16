@@ -27,6 +27,7 @@
      * [[Deploy Mode - Configuration]]
      * [[Deploy Mode - Map Nodes]]
      * [[Register Mode - Configuration]]
+     * [[Saving Details as a Cluster Creation Template]]
      * [[Deploying Cluster]]
      * [[Tracking Cluster Deployment Progress]]
      * [[Redeploying Cluster with Deployment Error]]<br/>
