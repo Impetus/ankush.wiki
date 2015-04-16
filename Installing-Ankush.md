@@ -24,7 +24,7 @@ Follow the below given steps:
 
 ## **Accessing**
 
-Access the application at http://<your IP>:8080/ankush
+Access the application at http://<<your IP>>:8080/ankush
 
 Default credentials:
 Username: admin
