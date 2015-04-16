@@ -8,11 +8,6 @@ Figure 64: Tracking Node Addition
 Figure 65: Node Addition Details
 
 
-Cluster Overview page displays the cluster tile state as “Adding Nodes…”
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image66.png)
-Figure 66: Adding Nodes… tile
-
 
 Open Cluster Details page, as already discussed, by clicking on the tile. This opens up a page as shown below:
 
