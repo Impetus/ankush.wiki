@@ -40,6 +40,7 @@ Common:
 
 
 Hadoop:
+
 1.	JMX data should be available on NameNode http Port (http://<NameNode IP>:<Port>/jmx)
 
 2.	For Hadoop1, NameNode and JobTracker should be on same node
@@ -50,6 +51,7 @@ Hadoop:
 
 
 Ganglia:
+
 1.	Ganglia services should be running on all nodes
 
 2.	Validating gmetad conf, gmond conf and RRD directory path existence
