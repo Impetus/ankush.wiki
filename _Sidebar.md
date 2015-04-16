@@ -21,6 +21,7 @@
      * [[General Details]]
      * [[Java]]
      * [[Working With Nodes]]
+     * [[Agent Directory]]
      * [[Configuring Vendor & Version]]
      * [[Configuring Technology Specific Details]]
      * [[Deploy Mode - Configuration]]
