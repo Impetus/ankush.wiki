@@ -55,6 +55,7 @@ The “Email Account” section allows the user to configure email account setti
 
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image18.png)
+
 Figure 18: Configure Email Account
 
 The mail client is authenticated with server (#1) for sending mail using above mail id (#3) & password (#4). For mail functionality to work properly the mentioned server (#1) must have valid working account present on it for sending mail. Also ensure that mail server & port is properly accessible from the Ankush server.
