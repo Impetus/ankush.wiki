@@ -16,11 +16,17 @@ Note: Add Node link is disabled if add node is already in progress.
 
 Follow the below given steps for adding a node:
 1.	Use the same steps for node retrieval using Search and Select Nodes section as done during Node Retrieval on Cluster creation page.
+
 2.	Allocate the Roles/Services across the nodes.
+
 3.	Click “Add”
+
 4.	If all the field validations are passed, node addition starts. Its progress is shown on same screen as illustrated in Tracking Node Addition section.
 
 Please note the following points for adding a node:
-1.	The prerequisites for the nodes to be added is same as for nodes used for cluster crea-tion as mentioned in Prerequisites section of Working With Nodes.
+
+1.	The prerequisites for the nodes to be added is same as for nodes used for cluster creation as mentioned in Prerequisites section of Working With Nodes.
+
 2.	While add node is in progress Add button is disabled. Add node is enabled once node addition process completed.
+
 3.	New nodes cannot be added in cluster while node addition is already in progress.
