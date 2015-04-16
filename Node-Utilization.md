@@ -13,7 +13,9 @@ Detailed node level monitoring graphs are accessible by clicking “>” in Util
 This includes various System Metrics graphs (i.e. CPU, Memory, Load, Network, and Packet) and other technology specific graphs organized across various relevant categories. 
 
 Note:
+
 1.	The technology specific graphs are covered in Node Utilization section of individual Technology specific guide.
+
 2.	System Metrics graphs are independent of technology.
 
 The graphs are displayed in a user-friendly tree view based categorization structure as shown below:
