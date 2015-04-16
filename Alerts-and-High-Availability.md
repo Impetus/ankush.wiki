@@ -2,6 +2,7 @@
 Click “Alerts and High Availability” from the left menu bar to view, access and update alert and warning thresholds. Refer to the screenshot as shown below to understand the navigation.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image79.png)
+
 Figure 79: Reaching Alerts and High Availability page
 
 
@@ -20,12 +21,14 @@ Note: There is a possibility that even if the utilization of none of the nodes i
 
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image81.png)
+
 Figure 81: Alerts Configuration
 
 
 Note that the refresh interval, warning and alerting thresholds are editable in the above form. In order to make it editable, click on the currently set value, it automatically converts into an editable field as shown below.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image82.png)
+
 Figure 82: Alerts - Editable Fields
 
 
