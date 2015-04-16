@@ -2,6 +2,7 @@
 Click “Delete Cluster…” from the Actions menu.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image87.png)
+
 Figure 87: Delete Cluster
 
 
