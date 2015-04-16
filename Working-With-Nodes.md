@@ -161,14 +161,15 @@ There are two main sections of inputs for node selection namely:
 
 Search and Select Nodes
 
-This section takes three inputs from the user:
+This section takes the following inputs from you:
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image39.png)
 Figure 39: Search & Select Nodes
 
 
-•	Mode: Captures the method of specifying node information which could be IP Range or File Upload
-o	IP Range: Provide a node detection pattern in the input “IP Range” as shown below:
+•	Mode: Captures the method of specifying node information which could be Host names or File Upload
+
+o 	Host Names: Provide comma separated host names as shown below:
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image40.png)
 Figure 40: Search Nodes: IP Range
