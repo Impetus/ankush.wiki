@@ -2,6 +2,7 @@
 To add new nodes to a cluster, click the “Add Nodes” link from dropdown “Actions” from the top rightmost corner of the screen.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image62.png)
+
 Figure 62: Adding Nodes
 
 
