@@ -6,4 +6,4 @@ Just configure details by updating values, if any, and click Apply. Refer to the
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image50.png)
 Figure 50: Configure Component - Deploy mode
 
-It should be noted that the above screenshot is of Configuration page of "Hadoop" component. In the similar fashion, you can easily configure Ganglia and Zookeeper.
+It should be noted that the above screenshot is of Configuration page of "Hadoop" component in the Deploy mode. In the similar fashion, you can easily configure Ganglia and Zookeeper as well.
