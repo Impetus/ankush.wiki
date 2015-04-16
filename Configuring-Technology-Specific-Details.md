@@ -17,6 +17,7 @@ You can either Deploy the required components (technologies) afresh or use the a
 Following is the scope and definition for registering a cluster. It can be counted as prerequisites.
 
 Common:
+
 1.	Cluster must be a valid and fully functional cluster
 
 2.	For components (Zookeeper and Hadoop), user must enable JMX via a port to enable Ankush monitoring before registration
