@@ -4,7 +4,7 @@ After completing necessary information for cluster creation, user can proceed fo
 In cluster overview page, user can now see a new cluster tile with its state as “Deploying”. If some error occurs during cluster deployment then the state-name of that tile changes to “Deployment Error” along with color coding of tile. Details related to deployment error can also be identified by clicking on that tile. Quickly Redeploy your cluster by using Redeploy functionality. Refer to “Redeploying Cluster with Deployment Error” section for more details.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image151.png)
-Figure: Cluster with "Deploying..." status
+Figure 52: Cluster with "Deploying..." status
 
 To monitor the progress of cluster under deployment, user needs to click on the cluster tile with status “Deploying…” which opens up a page using which cluster creation progress can be monitored.
 
