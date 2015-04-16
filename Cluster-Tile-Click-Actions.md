@@ -3,7 +3,7 @@ On Cluster Overview page, clicking the cluster tile, opens up different views ba
 
 ### **Cluster with Running/Critical/Warning State**
 
-Clicking on cluster tile with status as “Running” opens up a cluster details view which provides information about that cluster. This view is technology specific. In order to manage a cluster, refer to [Cluster Management](https://github.com/impetus-opensource/ankush/wiki/8-Cluster-Management) section. For more details on monitoring a cluster refer [Cluster Monitoring section](https://github.com/impetus-opensource/ankush/wiki/9-Cluster-Monitoring) section.
+Clicking on cluster tile with status as “Running” opens up a cluster details view which provides information about that cluster. This view is technology specific. In order to manage a cluster, refer to [Cluster Management](https://github.com/impetus-opensource/ankush/wiki/Cluster-Management) section. For more details on monitoring a cluster refer [Cluster Monitoring section](https://github.com/impetus-opensource/ankush/wiki/Cluster-Monitoring) section.
 
 ### **Cluster with Deploying State**
 
