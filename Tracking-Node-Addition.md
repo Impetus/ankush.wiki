@@ -1,33 +1,25 @@
 
-Node addition can be tracked along with its status through the node addition progress note that is displayed on top of the page.
+Node addition can be tracked along with its status through the operations page. First, retrieve the node to be added.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image64.png)
-Figure 64: Tracking Node Addition
+Figure 64: Retrieve node
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image65.png)
-Figure 65: Node Addition Details
+Figure 65: Perform Node Mapping
 
 
+Click on the timer icon as shown in the topmost right corner of the screen. This shows a list of ongoing operations as shown below:
 
-Open Cluster Details page, as already discussed, by clicking on the tile. This opens up a page as shown below:
+![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image66.png)
+Figure 66: Add Node Operation
+
+Click on "Add_Node" operation to view the node addition progress details as shown below.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image67.png)
-Figure 67: Node Addition on Cluster Details page
+Figure 67: Add Node Operation Details
 
 
-Click on the node addition tile to view further details of all the nodes as shown below.
+Click on the "See all operations" to view the complete list of operations performed as shown below.
 
 ![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image68.png)
-Figure 68: Node Addition in Progress
-
-
-When the nodes are successfully added, the node addition tile displays Node Addition as Completed.
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image69.png)
-Figure 69: Node Addition Completed
-
-
-And also a node deployment success message is shown on the Add Nodes page with status as Deployment Completed.
-
-![] (https://raw.githubusercontent.com/wiki/impetus-opensource/ankush/images/Image70.png)
-Figure 70: Node Addition Success
+Figure 68: Operations
