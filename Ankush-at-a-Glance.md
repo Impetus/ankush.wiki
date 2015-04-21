@@ -14,4 +14,4 @@ Ankush brings forth wide-ranging set of features as follows:
   * Ecosystem components deployment: Zookeeper
   * Configuration Management
   * Job Management (Submission, monitoring, priority change)
-  * Schedulers (default/fair/capacity)
+  * Schedulers (default, fair, capacity)
